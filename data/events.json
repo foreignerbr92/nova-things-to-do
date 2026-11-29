@@ -198,131 +198,6 @@
     ]
   },
   {
-    "id": "ba9406f007d85943",
-    "title": "Canadian Brass",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-11-28",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/canadian-brass/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-11-28",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
-    "id": "e8c0c25a8c8b2ed8",
-    "title": "Rocky Mountain High Experience: A John Denver Christmas",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-11-28",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/rocky-mountain-high-experience-a-john-denver-christmas/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-11-28",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
-    "id": "57026b3ac37210f6",
-    "title": "Events | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-11-28",
-    "time": "2:00 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.capitalonehall.com/events-tickets",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25,
-    "sources": [
-      "Capital One Hall"
-    ]
-  },
-  {
-    "id": "31f2ae6733ee41b2",
-    "title": "Holiday Deals: Save 25% Off Select Shows | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-11-28",
-    "time": "10AM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.capitalonehall.com/events-tickets/bfcm2026-coh?utm_campaign=black-friday&utm_source=Venue%20Website%20Ad&utm_medium=owned-website",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25,
-    "sources": [
-      "Capital One Hall"
-    ]
-  },
-  {
-    "id": "194c287f302e3a52",
-    "title": "Rocky Mountain High Experience: A John Denver Christmas | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-11-28",
-    "time": "6:30PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.capitalonehall.com/events/detail/john-denver-christmas",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25
-  },
-  {
-    "id": "2f9f3087cbd2dd9f",
-    "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-11-28",
-    "time": "9AM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/events/2026-11-28/?hide_subsequent_recurrences=1",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
-  },
-  {
     "id": "285cc7b654c1dafd",
     "title": "NUTCRACKER! Magical Christmas Ballet",
     "venue": "Fairfax-area venue",
@@ -401,7 +276,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-11-30"
+    "end": "2026-11-30",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "818b9c143ceba3aa",
@@ -467,6 +345,25 @@
     ]
   },
   {
+    "id": "6b3aabceeccf1b5c",
+    "title": "“Out With It” by Claire Saxe",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-02",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/out-with-it-by-claire-saxe/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-02"
+  },
+  {
     "id": "24ddf90cf5bc6a16",
     "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
     "venue": "Winchester-area venue",
@@ -486,6 +383,82 @@
     "sources": [
       "Winchester-Frederick County CVB"
     ]
+  },
+  {
+    "id": "e0fe205e8af63e1f",
+    "title": "ArtSpireVa’s Community Nutcracker",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-03",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/artspirevas-community-nutcracker/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-05"
+  },
+  {
+    "id": "189a7e7863d3a0cc",
+    "title": "The Jinkx & DeLa Holiday Show",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-03",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/the-jinkx-dela-holiday-show/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-03"
+  },
+  {
+    "id": "d5c6aefdbde25cf9",
+    "title": "The Tall Girls, by Meg Miroshnik",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-03",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/the-tall-girls-by-meg-miroshnik/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-20"
+  },
+  {
+    "id": "f339bd27f29504bd",
+    "title": "“Paint Bethesda” Exhibition",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-03",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Arts & Market",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/paint-bethesda-exhibition/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-21"
   },
   {
     "id": "388757ef97d36435",
@@ -1782,6 +1755,24 @@
     "sources": [
       "The Birchmere"
     ]
+  },
+  {
+    "id": "84b428fa104e04eb",
+    "title": "Events from December 2 - 05/29/2027",
+    "venue": "The Birchmere",
+    "city": "Alexandria",
+    "date": "2027-04-06",
+    "time": "7:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.birchmere.com/events/list/?hide_subsequent_recurrences=1&shortcode=f0b1cb7d",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The Birchmere",
+    "driveMin": 40
   },
   {
     "id": "1676722561890b68",
