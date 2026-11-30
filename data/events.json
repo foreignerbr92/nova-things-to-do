@@ -44,72 +44,6 @@
     ]
   },
   {
-    "id": "cf4a048168720852",
-    "title": "earn More The Elaborate Entrance of Chad Deity",
-    "venue": "NextStop Theatre",
-    "city": "Herndon",
-    "date": "2026-11-05",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.nextstoptheatre.org/2026-27-season",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "NextStop Theatre",
-    "driveMin": 30,
-    "end": "2026-11-29",
-    "sources": [
-      "NextStop Theatre"
-    ]
-  },
-  {
-    "id": "9739ac7131faa2d0",
-    "title": "Gallery B Presents: Intersections | Realism & Abstraction",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-11-06",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Arts & Market",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/gallery-b-presents-intersections-realism-abstraction/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-11-29",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
-    "id": "283686fd0a2bddc7",
-    "title": "‘City Life’ and November Show Opening Reception",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-11-06",
-    "time": "See official listing",
-    "price": 0,
-    "priceType": "fixed",
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/city-life-and-november-show-opening-reception/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-11-29",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
     "id": "f0cb5e9a10212fc6",
     "title": "Unwrap the Music",
     "venue": "Fairfax-area venue",
@@ -198,68 +132,6 @@
     ]
   },
   {
-    "id": "285cc7b654c1dafd",
-    "title": "NUTCRACKER! Magical Christmas Ballet",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-11-29",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/nutcracker-magical-christmas-ballet/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-11-29",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
-    "id": "039037ab0b43e8d9",
-    "title": "Professional Touring Artists Series: Yungchen Lhamo",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-11-29",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/professional-touring-artists-series-yungchen-lhamo/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-11-29"
-  },
-  {
-    "id": "42ea32b24e31bb79",
-    "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-11-29",
-    "time": "10AM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/events/2026-11-29/?hide_subsequent_recurrences=1",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
-  },
-  {
     "id": "418b1d70887a21da",
     "title": "Derek Hough Dance For The Holidays",
     "venue": "Fairfax-area venue",
@@ -345,6 +217,24 @@
     ]
   },
   {
+    "id": "7c9076c56e13fb5e",
+    "title": "Language Selection",
+    "venue": "Fairfax County parks",
+    "city": "Fairfax County",
+    "date": "2026-12-02",
+    "time": "3:00PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Park Event",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.fairfaxcounty.gov/events/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": true,
+    "source": "Fairfax County Park Authority",
+    "driveMin": 10
+  },
+  {
     "id": "6b3aabceeccf1b5c",
     "title": "“Out With It” by Claire Saxe",
     "venue": "Fairfax-area venue",
@@ -361,7 +251,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-02"
+    "end": "2026-12-02",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "24ddf90cf5bc6a16",
@@ -401,7 +294,29 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-05"
+    "end": "2026-12-05",
+    "sources": [
+      "ArtsFairfax"
+    ]
+  },
+  {
+    "id": "3ebfafb4d37e3184",
+    "title": "Local Artist Brent Erickson at Nepenthe Gallery",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-03",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Arts & Market",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/local-artist-brent-erickson-at-nepenthe-gallery/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-03"
   },
   {
     "id": "189a7e7863d3a0cc",
@@ -420,7 +335,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-03"
+    "end": "2026-12-03",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "d5c6aefdbde25cf9",
@@ -439,7 +357,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-20"
+    "end": "2026-12-20",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "f339bd27f29504bd",
@@ -458,7 +379,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-21"
+    "end": "2026-12-21",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "388757ef97d36435",
@@ -1121,6 +1045,99 @@
     "driveMin": 35,
     "sources": [
       "Workhouse Arts Center"
+    ]
+  },
+  {
+    "id": "8dabdabd121f8f9d",
+    "title": "Events for 11/30/2026",
+    "venue": "The Birchmere",
+    "city": "Alexandria",
+    "date": "2027-01-20",
+    "time": "7:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.birchmere.com/events/today/?hide_subsequent_recurrences=1&shortcode=f0b1cb7d",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The Birchmere",
+    "driveMin": 40
+  },
+  {
+    "id": "5af7d8fef761ff67",
+    "title": "Events for November 2026",
+    "venue": "The Birchmere",
+    "city": "Alexandria",
+    "date": "2027-01-20",
+    "time": "7:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.birchmere.com/events/month/?hide_subsequent_recurrences=1&shortcode=f0b1cb7d",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The Birchmere",
+    "driveMin": 40
+  },
+  {
+    "id": "19d328c68b370842",
+    "title": "Events from December 2 - 05/29/2027",
+    "venue": "The Birchmere",
+    "city": "Alexandria",
+    "date": "2027-01-20",
+    "time": "7:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.birchmere.com/events/list/?hide_subsequent_recurrences=1&shortcode=f0b1cb7d",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The Birchmere",
+    "driveMin": 40
+  },
+  {
+    "id": "ba7dfdaddd306c9e",
+    "title": "Past Events from",
+    "venue": "The Birchmere",
+    "city": "Alexandria",
+    "date": "2027-01-20",
+    "time": "7:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.birchmere.com/events/list/?shortcode=f0b1cb7d&eventDisplay=past",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The Birchmere",
+    "driveMin": 40
+  },
+  {
+    "id": "81c8d84ce5086be8",
+    "title": "RESCHEDULED TO",
+    "venue": "The Birchmere",
+    "city": "Alexandria",
+    "date": "2027-01-20",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.birchmere.com/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The Birchmere",
+    "driveMin": 40,
+    "sources": [
+      "The Birchmere"
     ]
   },
   {
@@ -2005,6 +2022,25 @@
     "sources": [
       "UMW Theatre"
     ]
+  },
+  {
+    "id": "45aa894ce8ba6bc6",
+    "title": "The Mystery of Edwin Drood",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2027-04-09",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/the-mystery-of-edwin-drood/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2027-05-01"
   },
   {
     "id": "d13860804c5b0c7c",
