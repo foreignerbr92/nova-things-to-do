@@ -44,28 +44,6 @@
     ]
   },
   {
-    "id": "f0cb5e9a10212fc6",
-    "title": "Unwrap the Music",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-11-10",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Music",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/unwrap-the-music/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-01",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
     "id": "ccc9dd6db0f245b3",
     "title": "McLean Project for the Arts Unveils Two New Exhibitions at MPA at McLean Community Center",
     "venue": "Fairfax-area venue",
@@ -132,91 +110,6 @@
     ]
   },
   {
-    "id": "418b1d70887a21da",
-    "title": "Derek Hough Dance For The Holidays",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-11-30",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/derek-hough-dance-for-the-holidays/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-11-30",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
-    "id": "818b9c143ceba3aa",
-    "title": "Derek Hough Dance For The Holidays | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-11-30",
-    "time": "7PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.capitalonehall.com/events/detail/derek-hough-dance-for-the-holidays",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25,
-    "sources": [
-      "Capital One Hall"
-    ]
-  },
-  {
-    "id": "484e05c6f51bbae9",
-    "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-11-30",
-    "time": "7:00 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/events/2026-11-30/?hide_subsequent_recurrences=1",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
-  },
-  {
-    "id": "388a09d2eb050fb1",
-    "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-12-01",
-    "time": "9:00 AM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/events/2026-12-01/?hide_subsequent_recurrences=1",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
-  },
-  {
     "id": "7c9076c56e13fb5e",
     "title": "Language Selection",
     "venue": "Fairfax County parks",
@@ -232,7 +125,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": true,
     "source": "Fairfax County Park Authority",
-    "driveMin": 10
+    "driveMin": 10,
+    "sources": [
+      "Fairfax County Park Authority"
+    ]
   },
   {
     "id": "6b3aabceeccf1b5c",
@@ -316,7 +212,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-03"
+    "end": "2026-12-03",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "189a7e7863d3a0cc",
@@ -385,6 +284,45 @@
     ]
   },
   {
+    "id": "6365e79e13ed440a",
+    "title": "Events | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2026-12-03",
+    "time": "6PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events-tickets",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25,
+    "sources": [
+      "Capital One Hall"
+    ]
+  },
+  {
+    "id": "dcfab1812abe0a06",
+    "title": "Holiday Deals: Save 25% Off Select Shows | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2026-12-03",
+    "time": "10AM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events-tickets/bfcm2026-coh",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
+  },
+  {
     "id": "388757ef97d36435",
     "title": "The Jinkx & DeLa Holiday Show | Capital One Hall",
     "venue": "Capital One Hall",
@@ -425,6 +363,25 @@
     "sources": [
       "Winchester-Frederick County CVB"
     ]
+  },
+  {
+    "id": "2b2dc82b55ade547",
+    "title": "McLean Holiday Art & Crafts Festival",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-04",
+    "time": "See official listing",
+    "price": 0,
+    "priceType": "fixed",
+    "cat": "Festival",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/mclean-holiday-art-crafts-festival-2/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-06"
   },
   {
     "id": "22836eb91063ee5c",
@@ -488,6 +445,42 @@
     "sources": [
       "Winchester-Frederick County CVB"
     ]
+  },
+  {
+    "id": "87f3a3257212d6f0",
+    "title": "Group Sales | Capital One Hall | Tysons, VA | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2026-12-06",
+    "time": "8PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events-tickets/group-sales",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
+  },
+  {
+    "id": "aa1f16ef240eea0d",
+    "title": "Allman Betts Family Revival: A DECADE OF REVIVAL | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2026-12-07",
+    "time": "7PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events/detail/allman-betts-family-revival-a-decade-of-revival",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
   },
   {
     "id": "33afbd10c9536923",
@@ -676,6 +669,24 @@
     ]
   },
   {
+    "id": "19b579f8fbd7adea",
+    "title": "Michael W. Smith Every Christmas | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2026-12-14",
+    "time": "6:00PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events/detail/michael-w-smith-every-christmas-1",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
+  },
+  {
     "id": "ae4272dd294c4602",
     "title": "Sue Foley / GA-20: Together for the Holidays | Capital One Hall",
     "venue": "Capital One Hall",
@@ -691,7 +702,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Capital One Hall",
-    "driveMin": 25
+    "driveMin": 25,
+    "sources": [
+      "Capital One Hall"
+    ]
   },
   {
     "id": "0b2f15ce515354d5",
@@ -797,6 +811,24 @@
     "sources": [
       "Workhouse Arts Center"
     ]
+  },
+  {
+    "id": "7240a2e26e25d661",
+    "title": "LUTHER RELIVES “Holiday Show” Featuring WILLIAM “SMOOTH” WARDLAW",
+    "venue": "The Birchmere",
+    "city": "Alexandria",
+    "date": "2026-12-20",
+    "time": "7:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.birchmere.com/events/luther-relives-holiday-show-featuring-william-smooth-wardlaw/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The Birchmere",
+    "driveMin": 40
   },
   {
     "id": "2083167e24647d93",
@@ -1066,6 +1098,24 @@
     "driveMin": 40
   },
   {
+    "id": "b00ce80c18c61e36",
+    "title": "Events for 12/02/2026",
+    "venue": "The Birchmere",
+    "city": "Alexandria",
+    "date": "2027-01-20",
+    "time": "7:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.birchmere.com/events/today/?hide_subsequent_recurrences=1&shortcode=f0b1cb7d",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The Birchmere",
+    "driveMin": 40
+  },
+  {
     "id": "5af7d8fef761ff67",
     "title": "Events for November 2026",
     "venue": "The Birchmere",
@@ -1081,11 +1131,32 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "The Birchmere",
-    "driveMin": 40
+    "driveMin": 40,
+    "sources": [
+      "The Birchmere"
+    ]
   },
   {
     "id": "19d328c68b370842",
     "title": "Events from December 2 - 05/29/2027",
+    "venue": "The Birchmere",
+    "city": "Alexandria",
+    "date": "2027-01-20",
+    "time": "7:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.birchmere.com/events/list/?hide_subsequent_recurrences=1&shortcode=f0b1cb7d",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The Birchmere",
+    "driveMin": 40
+  },
+  {
+    "id": "4dec6ed386524979",
+    "title": "Events from December 2 - 06/09/2027",
     "venue": "The Birchmere",
     "city": "Alexandria",
     "date": "2027-01-20",
@@ -1117,7 +1188,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "The Birchmere",
-    "driveMin": 40
+    "driveMin": 40,
+    "sources": [
+      "The Birchmere"
+    ]
   },
   {
     "id": "81c8d84ce5086be8",
@@ -2040,7 +2114,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2027-05-01"
+    "end": "2027-05-01",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "d13860804c5b0c7c",
