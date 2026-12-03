@@ -22,28 +22,6 @@
     ]
   },
   {
-    "id": "ba61286f5556547d",
-    "title": "Holiday Singing Fun",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-11-04",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/holiday-singing-fun/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-02",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
     "id": "ccc9dd6db0f245b3",
     "title": "McLean Project for the Arts Unveils Two New Exhibitions at MPA at McLean Community Center",
     "venue": "Fairfax-area venue",
@@ -107,70 +85,6 @@
     "end": "2027-02-20",
     "sources": [
       "ArtsFairfax"
-    ]
-  },
-  {
-    "id": "7c9076c56e13fb5e",
-    "title": "Language Selection",
-    "venue": "Fairfax County parks",
-    "city": "Fairfax County",
-    "date": "2026-12-02",
-    "time": "3:00PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Park Event",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.fairfaxcounty.gov/events/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": true,
-    "source": "Fairfax County Park Authority",
-    "driveMin": 10,
-    "sources": [
-      "Fairfax County Park Authority"
-    ]
-  },
-  {
-    "id": "6b3aabceeccf1b5c",
-    "title": "“Out With It” by Claire Saxe",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-02",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/out-with-it-by-claire-saxe/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-02",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
-    "id": "24ddf90cf5bc6a16",
-    "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-12-02",
-    "time": "6:00 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/events/2026-12-02/?hide_subsequent_recurrences=1",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
     ]
   },
   {
@@ -365,6 +279,44 @@
     ]
   },
   {
+    "id": "253575bdc973a8d2",
+    "title": "BalletNova’s Nutcracker",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-04",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/balletnovas-nutcracker/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-06"
+  },
+  {
+    "id": "52f20526d1ce77a3",
+    "title": "Madeline’s Christmas",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-04",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/madelines-christmas-2/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-20"
+  },
+  {
     "id": "2b2dc82b55ade547",
     "title": "McLean Holiday Art & Crafts Festival",
     "venue": "Fairfax-area venue",
@@ -381,7 +333,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-06"
+    "end": "2026-12-06",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "22836eb91063ee5c",
@@ -684,7 +639,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Capital One Hall",
-    "driveMin": 25
+    "driveMin": 25,
+    "sources": [
+      "Capital One Hall"
+    ]
   },
   {
     "id": "ae4272dd294c4602",
@@ -828,7 +786,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "The Birchmere",
-    "driveMin": 40
+    "driveMin": 40,
+    "sources": [
+      "The Birchmere"
+    ]
   },
   {
     "id": "2083167e24647d93",
@@ -1827,6 +1788,24 @@
     ]
   },
   {
+    "id": "0f963c1386e96062",
+    "title": "Events for 12/03/2026",
+    "venue": "The Birchmere",
+    "city": "Alexandria",
+    "date": "2027-04-06",
+    "time": "7:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.birchmere.com/events/today/?hide_subsequent_recurrences=1&shortcode=f0b1cb7d",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The Birchmere",
+    "driveMin": 40
+  },
+  {
     "id": "91894ae5fe627e54",
     "title": "Events for September 2026",
     "venue": "The Birchmere",
@@ -1850,6 +1829,24 @@
   {
     "id": "84b428fa104e04eb",
     "title": "Events from December 2 - 05/29/2027",
+    "venue": "The Birchmere",
+    "city": "Alexandria",
+    "date": "2027-04-06",
+    "time": "7:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.birchmere.com/events/list/?hide_subsequent_recurrences=1&shortcode=f0b1cb7d",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The Birchmere",
+    "driveMin": 40
+  },
+  {
+    "id": "7271d3cdbdb7cfc6",
+    "title": "Events from December 3 - 06/09/2027",
     "venue": "The Birchmere",
     "city": "Alexandria",
     "date": "2027-04-06",
