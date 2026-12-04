@@ -110,50 +110,6 @@
     ]
   },
   {
-    "id": "3ebfafb4d37e3184",
-    "title": "Local Artist Brent Erickson at Nepenthe Gallery",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-03",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Arts & Market",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/local-artist-brent-erickson-at-nepenthe-gallery/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-03",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
-    "id": "189a7e7863d3a0cc",
-    "title": "The Jinkx & DeLa Holiday Show",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-03",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/the-jinkx-dela-holiday-show/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-03",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
     "id": "d5c6aefdbde25cf9",
     "title": "The Tall Girls, by Meg Miroshnik",
     "venue": "Fairfax-area venue",
@@ -198,85 +154,23 @@
     ]
   },
   {
-    "id": "6365e79e13ed440a",
-    "title": "Events | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-12-03",
-    "time": "6PM",
+    "id": "07cc39fc248e79b6",
+    "title": "A Christmas Carol",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-04",
+    "time": "See official listing",
     "price": null,
     "priceType": null,
     "cat": "Experience",
     "deal": false,
     "verified": true,
-    "url": "https://www.capitalonehall.com/events-tickets",
+    "url": "https://artsfairfax.org/event/a-christmas-carol/",
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25,
-    "sources": [
-      "Capital One Hall"
-    ]
-  },
-  {
-    "id": "dcfab1812abe0a06",
-    "title": "Holiday Deals: Save 25% Off Select Shows | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-12-03",
-    "time": "10AM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.capitalonehall.com/events-tickets/bfcm2026-coh",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25
-  },
-  {
-    "id": "388757ef97d36435",
-    "title": "The Jinkx & DeLa Holiday Show | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-12-03",
-    "time": "6PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.capitalonehall.com/events/detail/the-jinkx-dela-holiday-show-1",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25,
-    "sources": [
-      "Capital One Hall"
-    ]
-  },
-  {
-    "id": "c8c7f112d6c14def",
-    "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-12-03",
-    "time": "7:30 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/events/2026-12-03/?hide_subsequent_recurrences=1",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-13"
   },
   {
     "id": "253575bdc973a8d2",
@@ -295,7 +189,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-06"
+    "end": "2026-12-06",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "52f20526d1ce77a3",
@@ -314,7 +211,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-20"
+    "end": "2026-12-20",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "2b2dc82b55ade547",
@@ -337,6 +237,25 @@
     "sources": [
       "ArtsFairfax"
     ]
+  },
+  {
+    "id": "f362e263b4e29b29",
+    "title": "“Sounds of Christmas”",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-04",
+    "time": "See official listing",
+    "price": 0,
+    "priceType": "fixed",
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/sounds-of-christmas/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-04"
   },
   {
     "id": "22836eb91063ee5c",
@@ -1803,7 +1722,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "The Birchmere",
-    "driveMin": 40
+    "driveMin": 40,
+    "sources": [
+      "The Birchmere"
+    ]
   },
   {
     "id": "91894ae5fe627e54",
@@ -1860,7 +1782,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "The Birchmere",
-    "driveMin": 40
+    "driveMin": 40,
+    "sources": [
+      "The Birchmere"
+    ]
   },
   {
     "id": "1676722561890b68",
@@ -2156,6 +2081,45 @@
     "driveMin": 35,
     "sources": [
       "Workhouse Arts Center"
+    ]
+  },
+  {
+    "id": "70456e92fd1949e9",
+    "title": "Shows & Events",
+    "venue": "Signature Theatre",
+    "city": "Arlington",
+    "date": "2027-04-27",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.sigtheatre.org/shows-and-events/events",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Signature Theatre",
+    "driveMin": 35
+  },
+  {
+    "id": "eedb75126d8b3ed5",
+    "title": "Signature's Education Studios Improv for Middle School For Ages 11-14",
+    "venue": "Signature Theatre",
+    "city": "Arlington",
+    "date": "2027-04-27",
+    "time": "7:30PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Comedy",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.sigtheatre.org/shows-and-events/all-events/2026-2027/improv-for-middle-school",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Signature Theatre",
+    "driveMin": 35,
+    "sources": [
+      "Signature Theatre"
     ]
   },
   {
