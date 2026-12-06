@@ -88,28 +88,6 @@
     ]
   },
   {
-    "id": "e0fe205e8af63e1f",
-    "title": "ArtSpireVa’s Community Nutcracker",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-03",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/artspirevas-community-nutcracker/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-05",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
     "id": "d5c6aefdbde25cf9",
     "title": "The Tall Girls, by Meg Miroshnik",
     "venue": "Fairfax-area venue",
@@ -214,7 +192,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-20"
+    "end": "2026-12-20",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "f644c49c01f9942f",
@@ -233,7 +214,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2027-01-03"
+    "end": "2027-01-03",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "52f20526d1ce77a3",
@@ -280,46 +264,23 @@
     ]
   },
   {
-    "id": "77e4425c5dbf16cf",
-    "title": "THE TALL GIRLS DECEMBER 3-20, 2026 — 1st Stage",
-    "venue": "1st Stage",
-    "city": "Tysons",
-    "date": "2026-12-05",
-    "time": "7:30PM",
+    "id": "5e5e3f5acb5ff739",
+    "title": "Centre Company presents The Nutcracker",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-06",
+    "time": "See official listing",
     "price": null,
     "priceType": null,
     "cat": "Experience",
     "deal": false,
     "verified": true,
-    "url": "https://1ststage.org/the-tall-girls",
+    "url": "https://artsfairfax.org/event/centre-company-presents-the-nutcracker-2/",
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
-    "source": "1st Stage",
-    "driveMin": 25,
-    "sources": [
-      "1st Stage"
-    ]
-  },
-  {
-    "id": "4f0360671176f0ec",
-    "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-12-05",
-    "time": "9PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/events/2026-12-05/?hide_subsequent_recurrences=1",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-06"
   },
   {
     "id": "87f3a3257212d6f0",
@@ -356,6 +317,24 @@
     "park": false,
     "source": "Capital One Hall",
     "driveMin": 25
+  },
+  {
+    "id": "fae28ce07f1cd0dd",
+    "title": "Events | The State Theatre",
+    "venue": "The State Theatre",
+    "city": "Falls Church",
+    "date": "2026-12-08",
+    "time": "7:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Theatre",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.thestatetheatre.com/events",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The State Theatre",
+    "driveMin": 30
   },
   {
     "id": "33afbd10c9536923",
@@ -712,6 +691,27 @@
     ]
   },
   {
+    "id": "6357f56002720b80",
+    "title": "Mamma Mania! - The American Tribute to ABBA! | The State Theatre",
+    "venue": "The State Theatre",
+    "city": "Falls Church",
+    "date": "2026-12-26",
+    "time": "8:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Theatre",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.thestatetheatre.com/event-details/mamma-mania-the-american-tribute-to-abba",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The State Theatre",
+    "driveMin": 30,
+    "sources": [
+      "The State Theatre"
+    ]
+  },
+  {
     "id": "2083167e24647d93",
     "title": "Camelot",
     "venue": "Workhouse Arts Center",
@@ -790,7 +790,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": true,
     "source": "Fairfax County Park Authority",
-    "driveMin": 10
+    "driveMin": 10,
+    "sources": [
+      "Fairfax County Park Authority"
+    ]
   },
   {
     "id": "449bb734b1284bd1",
@@ -812,6 +815,24 @@
     "sources": [
       "Workhouse Arts Center"
     ]
+  },
+  {
+    "id": "c1bab4f3e46f8ab1",
+    "title": "Private Event | The State Theatre",
+    "venue": "The State Theatre",
+    "city": "Falls Church",
+    "date": "2027-01-03",
+    "time": "5:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Theatre",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.thestatetheatre.com/event-details/private-event",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The State Theatre",
+    "driveMin": 30
   },
   {
     "id": "a1e0b70be0e0ba96",
