@@ -154,28 +154,6 @@
     ]
   },
   {
-    "id": "253575bdc973a8d2",
-    "title": "BalletNova’s Nutcracker",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-04",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/balletnovas-nutcracker/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-06",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
     "id": "2ba8c0862accd014",
     "title": "Del Ray Artisans 31st Annual Fine Art & Fine Craft Holiday MarketFirst 3 Weekends in December 2026",
     "venue": "Fairfax-area venue",
@@ -242,65 +220,6 @@
     ]
   },
   {
-    "id": "2b2dc82b55ade547",
-    "title": "McLean Holiday Art & Crafts Festival",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-04",
-    "time": "See official listing",
-    "price": 0,
-    "priceType": "fixed",
-    "cat": "Festival",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/mclean-holiday-art-crafts-festival-2/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-06",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
-    "id": "5e5e3f5acb5ff739",
-    "title": "Centre Company presents The Nutcracker",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-06",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/centre-company-presents-the-nutcracker-2/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-06"
-  },
-  {
-    "id": "87f3a3257212d6f0",
-    "title": "Group Sales | Capital One Hall | Tysons, VA | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-12-06",
-    "time": "8PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.capitalonehall.com/events-tickets/group-sales",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25
-  },
-  {
     "id": "aa1f16ef240eea0d",
     "title": "Allman Betts Family Revival: A DECADE OF REVIVAL | Capital One Hall",
     "venue": "Capital One Hall",
@@ -316,7 +235,31 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Capital One Hall",
-    "driveMin": 25
+    "driveMin": 25,
+    "sources": [
+      "Capital One Hall"
+    ]
+  },
+  {
+    "id": "18df07edef200262",
+    "title": "Events | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2026-12-07",
+    "time": "7PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events-tickets",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25,
+    "sources": [
+      "Capital One Hall"
+    ]
   },
   {
     "id": "fae28ce07f1cd0dd",
@@ -334,7 +277,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "The State Theatre",
-    "driveMin": 30
+    "driveMin": 30,
+    "sources": [
+      "The State Theatre"
+    ]
   },
   {
     "id": "33afbd10c9536923",
@@ -523,6 +469,24 @@
     ]
   },
   {
+    "id": "8d86a086ff2da047",
+    "title": "Holiday Deals: Save 25% Off Select Shows | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2026-12-14",
+    "time": "10AM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events-tickets/bfcm2026-coh",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
+  },
+  {
     "id": "19b579f8fbd7adea",
     "title": "Michael W. Smith Every Christmas | Capital One Hall",
     "venue": "Capital One Hall",
@@ -605,6 +569,24 @@
     "sources": [
       "Workhouse Arts Center"
     ]
+  },
+  {
+    "id": "2664d2c72ef263fa",
+    "title": "A Home For The Holidays | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2026-12-19",
+    "time": "6PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events/detail/a-home-for-the-holidays",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
   },
   {
     "id": "4bd6012b98ccf0cf",
@@ -832,7 +814,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "The State Theatre",
-    "driveMin": 30
+    "driveMin": 30,
+    "sources": [
+      "The State Theatre"
+    ]
   },
   {
     "id": "a1e0b70be0e0ba96",
