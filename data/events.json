@@ -220,46 +220,23 @@
     ]
   },
   {
-    "id": "aa1f16ef240eea0d",
-    "title": "Allman Betts Family Revival: A DECADE OF REVIVAL | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-12-07",
-    "time": "7PM",
+    "id": "4549574d0f91a7ef",
+    "title": "Creative Cauldron Stage Presents: 2026 Holiday Cabaret Series",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-06",
+    "time": "See official listing",
     "price": null,
     "priceType": null,
     "cat": "Experience",
     "deal": false,
     "verified": true,
-    "url": "https://www.capitalonehall.com/events/detail/allman-betts-family-revival-a-decade-of-revival",
+    "url": "https://artsfairfax.org/event/creative-cauldron-stage-presents-2026-holiday-cabaret-series/",
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25,
-    "sources": [
-      "Capital One Hall"
-    ]
-  },
-  {
-    "id": "18df07edef200262",
-    "title": "Events | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-12-07",
-    "time": "7PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.capitalonehall.com/events-tickets",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25,
-    "sources": [
-      "Capital One Hall"
-    ]
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-17"
   },
   {
     "id": "fae28ce07f1cd0dd",
@@ -281,6 +258,25 @@
     "sources": [
       "The State Theatre"
     ]
+  },
+  {
+    "id": "22ddd4af4a75f6e5",
+    "title": "BABYLONS DEATH MACHINE / Gullah Jack / Jamal Moore At Rhizome DC",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-09",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/babylons-death-machine-gullah-jack-jamal-moore-at-rhizome-dc/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-09"
   },
   {
     "id": "33afbd10c9536923",
@@ -547,6 +543,27 @@
     "driveMin": 10,
     "sources": [
       "Fairfax County Park Authority"
+    ]
+  },
+  {
+    "id": "2c932fcd6e2c9982",
+    "title": "Danger Bird: Neil Young Tribute & Grateful Allman Band Experience | The State Theatre",
+    "venue": "The State Theatre",
+    "city": "Falls Church",
+    "date": "2026-12-18",
+    "time": "8:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Theatre",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.thestatetheatre.com/event-details/danger-bird-neil-young-tribute-grateful-allman-band-experience",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The State Theatre",
+    "driveMin": 30,
+    "sources": [
+      "The State Theatre"
     ]
   },
   {
@@ -985,6 +1002,24 @@
     ]
   },
   {
+    "id": "9b5f947e2f706ee5",
+    "title": "Sound Bath - Integration",
+    "venue": "Workhouse Arts Center",
+    "city": "Lorton",
+    "date": "2027-01-17",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.workhousearts.org/calendar",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Workhouse Arts Center",
+    "driveMin": 35
+  },
+  {
     "id": "8dabdabd121f8f9d",
     "title": "Events for 11/30/2026",
     "venue": "The Birchmere",
@@ -1246,6 +1281,24 @@
     "sources": [
       "Workhouse Arts Center"
     ]
+  },
+  {
+    "id": "51c5a3dee1f78635",
+    "title": "Sound Bath - Transcendence",
+    "venue": "Workhouse Arts Center",
+    "city": "Lorton",
+    "date": "2027-02-21",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.workhousearts.org/calendar",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Workhouse Arts Center",
+    "driveMin": 35
   },
   {
     "id": "b5b1a071b6f2ad1d",
