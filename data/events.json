@@ -236,68 +236,29 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-17"
-  },
-  {
-    "id": "fae28ce07f1cd0dd",
-    "title": "Events | The State Theatre",
-    "venue": "The State Theatre",
-    "city": "Falls Church",
-    "date": "2026-12-08",
-    "time": "7:00 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Theatre",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.thestatetheatre.com/events",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "The State Theatre",
-    "driveMin": 30,
+    "end": "2026-12-17",
     "sources": [
-      "The State Theatre"
+      "ArtsFairfax"
     ]
   },
   {
-    "id": "22ddd4af4a75f6e5",
-    "title": "BABYLONS DEATH MACHINE / Gullah Jack / Jamal Moore At Rhizome DC",
+    "id": "26d57f47ca8f0e36",
+    "title": "Winter Wonderland: PWAS Member Art Exhibition",
     "venue": "Fairfax-area venue",
     "city": "Fairfax County",
     "date": "2026-12-09",
     "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
+    "price": 0,
+    "priceType": "fixed",
+    "cat": "Arts & Market",
     "deal": false,
     "verified": true,
-    "url": "https://artsfairfax.org/event/babylons-death-machine-gullah-jack-jamal-moore-at-rhizome-dc/",
+    "url": "https://artsfairfax.org/event/winter-wonderland-pwas-member-art-exhibition/",
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-09"
-  },
-  {
-    "id": "33afbd10c9536923",
-    "title": "Language Selection",
-    "venue": "Fairfax County parks",
-    "city": "Fairfax County",
-    "date": "2026-12-09",
-    "time": "2:00PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Park Event",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.fairfaxcounty.gov/events/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": true,
-    "source": "Fairfax County Park Authority",
-    "driveMin": 10,
-    "sources": [
-      "Fairfax County Park Authority"
-    ]
+    "end": "2027-02-07"
   },
   {
     "id": "ddf9e251997da7a7",
@@ -337,6 +298,24 @@
     "sources": [
       "Franklin Park Arts Center"
     ]
+  },
+  {
+    "id": "01143c4f516ee1b7",
+    "title": "Events | The State Theatre",
+    "venue": "The State Theatre",
+    "city": "Falls Church",
+    "date": "2026-12-11",
+    "time": "7:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Theatre",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.thestatetheatre.com/events",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The State Theatre",
+    "driveMin": 30
   },
   {
     "id": "98edc88c4f0caf9f",
@@ -1017,7 +996,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Workhouse Arts Center",
-    "driveMin": 35
+    "driveMin": 35,
+    "sources": [
+      "Workhouse Arts Center"
+    ]
   },
   {
     "id": "8dabdabd121f8f9d",
@@ -1298,7 +1280,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Workhouse Arts Center",
-    "driveMin": 35
+    "driveMin": 35,
+    "sources": [
+      "Workhouse Arts Center"
+    ]
   },
   {
     "id": "b5b1a071b6f2ad1d",
@@ -1720,6 +1705,24 @@
     "sources": [
       "Signature Theatre"
     ]
+  },
+  {
+    "id": "fb6451f6399e6ec7",
+    "title": "Shows & Events",
+    "venue": "Signature Theatre",
+    "city": "Arlington",
+    "date": "2027-04-05",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.sigtheatre.org/shows-and-events",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Signature Theatre",
+    "driveMin": 35
   },
   {
     "id": "2e8d7fd5c7c5202c",
