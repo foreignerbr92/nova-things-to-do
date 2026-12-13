@@ -242,66 +242,6 @@
     ]
   },
   {
-    "id": "6d615db9897ce256",
-    "title": "2nd Saturday Open House & Art Walk",
-    "venue": "Workhouse Arts Center",
-    "city": "Lorton",
-    "date": "2026-12-12",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Arts & Market",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.workhousearts.org/calendar",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Workhouse Arts Center",
-    "driveMin": 35,
-    "sources": [
-      "Workhouse Arts Center"
-    ]
-  },
-  {
-    "id": "1a6361c418db0f64",
-    "title": "Camelot",
-    "venue": "Workhouse Arts Center",
-    "city": "Lorton",
-    "date": "2026-12-12",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.workhousearts.org/calendar",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Workhouse Arts Center",
-    "driveMin": 35,
-    "sources": [
-      "Workhouse Arts Center"
-    ]
-  },
-  {
-    "id": "66d675e7fc20efa1",
-    "title": "Events Calendar — Workhouse Arts Center",
-    "venue": "Workhouse Arts Center",
-    "city": "Lorton",
-    "date": "2026-12-12",
-    "time": "6:00 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.workhousearts.org/calendar",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Workhouse Arts Center",
-    "driveMin": 35
-  },
-  {
     "id": "b4e8f96703c6880f",
     "title": "Camelot",
     "venue": "Workhouse Arts Center",
@@ -776,6 +716,24 @@
     ]
   },
   {
+    "id": "cab38d3c2400aef8",
+    "title": "Live Theater & Concerts Loudoun VA — Franklin Park",
+    "venue": "Franklin Park Arts Center",
+    "city": "Purcellville",
+    "date": "2027-01-09",
+    "time": "8:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Theatre",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.franklinparkartscenter.org/performances/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Franklin Park Arts Center",
+    "driveMin": 50
+  },
+  {
     "id": "ccdad844b3ca4015",
     "title": "Camelot",
     "venue": "Workhouse Arts Center",
@@ -1031,7 +989,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": true,
     "source": "Fairfax County Park Authority",
-    "driveMin": 10
+    "driveMin": 10,
+    "sources": [
+      "Fairfax County Park Authority"
+    ]
   },
   {
     "id": "793e93b03ba1834d",
