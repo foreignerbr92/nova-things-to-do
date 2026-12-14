@@ -110,28 +110,6 @@
     ]
   },
   {
-    "id": "07cc39fc248e79b6",
-    "title": "A Christmas Carol",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-04",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/a-christmas-carol/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-13",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
     "id": "2ba8c0862accd014",
     "title": "Del Ray Artisans 31st Annual Fine Art & Fine Craft Holiday MarketFirst 3 Weekends in December 2026",
     "venue": "Fairfax-area venue",
@@ -242,25 +220,23 @@
     ]
   },
   {
-    "id": "b4e8f96703c6880f",
-    "title": "Camelot",
-    "venue": "Workhouse Arts Center",
-    "city": "Lorton",
-    "date": "2026-12-13",
+    "id": "b37a13cc4205e307",
+    "title": "Holiday Art Market Opens at Nepenthe Gallery",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-10",
     "time": "See official listing",
     "price": null,
     "priceType": null,
-    "cat": "Experience",
+    "cat": "Arts & Market",
     "deal": false,
     "verified": true,
-    "url": "https://www.workhousearts.org/calendar",
+    "url": "https://artsfairfax.org/event/holiday-art-market-opens-at-nepenthe-gallery/",
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
-    "source": "Workhouse Arts Center",
-    "driveMin": 35,
-    "sources": [
-      "Workhouse Arts Center"
-    ]
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-22"
   },
   {
     "id": "8d86a086ff2da047",
@@ -365,6 +341,24 @@
     ]
   },
   {
+    "id": "aae311c86475b476",
+    "title": "Events | The State Theatre",
+    "venue": "The State Theatre",
+    "city": "Falls Church",
+    "date": "2026-12-18",
+    "time": "8:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Theatre",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.thestatetheatre.com/events",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The State Theatre",
+    "driveMin": 30
+  },
+  {
     "id": "9e5d79a960212fdb",
     "title": "Camelot",
     "venue": "Workhouse Arts Center",
@@ -384,6 +378,24 @@
     "sources": [
       "Workhouse Arts Center"
     ]
+  },
+  {
+    "id": "c1997b63a61a940c",
+    "title": "Events Calendar — Workhouse Arts Center",
+    "venue": "Workhouse Arts Center",
+    "city": "Lorton",
+    "date": "2026-12-18",
+    "time": "8:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.workhousearts.org/calendar",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Workhouse Arts Center",
+    "driveMin": 35
   },
   {
     "id": "2664d2c72ef263fa",
@@ -572,6 +584,102 @@
     ]
   },
   {
+    "id": "ee305e231371c369",
+    "title": "A Magical Night In Old Town New Year's Eve Celebration - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2026-12-31",
+    "time": "10:00 AM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/event/new-years-eve-celebration-glow-party-and-laser-light-show/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
+  },
+  {
+    "id": "3d18c9f0c0a7afea",
+    "title": "An Enchanted Night at Sweet Caroline's - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2026-12-31",
+    "time": "7:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/event/an-enchanted-night-at-sweet-carolines/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
+  },
+  {
+    "id": "0d03fd9f2eeecbc7",
+    "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2026-12-31",
+    "time": "2PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/events/list/?hide_subsequent_recurrences=1",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
+  },
+  {
+    "id": "ef57e7e648632275",
+    "title": "North Loudoun Street, Winchester, VA, United States A Magical New Year’s Eve in Old Town",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2026-12-31",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/events/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
+  },
+  {
+    "id": "aeb70a3e9b7fed99",
+    "title": "evening. Head to the Old Courthouse lawn ... Read more Thu 31 An Enchanted Night at Sweet Caroline’s",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2026-12-31",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/events/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
+  },
+  {
     "id": "eff7b6e029e272ac",
     "title": "Language Selection",
     "venue": "Fairfax County parks",
@@ -591,6 +699,24 @@
     "sources": [
       "Fairfax County Park Authority"
     ]
+  },
+  {
+    "id": "e988857082711924",
+    "title": "PM",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-01",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/events/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
   },
   {
     "id": "449bb734b1284bd1",
@@ -731,7 +857,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Franklin Park Arts Center",
-    "driveMin": 50
+    "driveMin": 50,
+    "sources": [
+      "Franklin Park Arts Center"
+    ]
   },
   {
     "id": "ccdad844b3ca4015",
