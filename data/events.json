@@ -236,39 +236,24 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-22"
+    "end": "2026-12-22",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
-    "id": "8d86a086ff2da047",
-    "title": "Holiday Deals: Save 25% Off Select Shows | Capital One Hall",
+    "id": "e4cb5a2658b80a7a",
+    "title": "Events | Capital One Hall",
     "venue": "Capital One Hall",
     "city": "Tysons",
-    "date": "2026-12-14",
-    "time": "10AM",
+    "date": "2026-12-15",
+    "time": "7:00 PM",
     "price": null,
     "priceType": null,
     "cat": "Experience",
     "deal": false,
     "verified": true,
-    "url": "https://www.capitalonehall.com/events-tickets/bfcm2026-coh",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25
-  },
-  {
-    "id": "19b579f8fbd7adea",
-    "title": "Michael W. Smith Every Christmas | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-12-14",
-    "time": "6:00PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.capitalonehall.com/events/detail/michael-w-smith-every-christmas-1",
+    "url": "https://www.capitalonehall.com/events-tickets",
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Capital One Hall",
@@ -320,6 +305,24 @@
     ]
   },
   {
+    "id": "ad3c817ed7c72d15",
+    "title": "The Snowman: Live in Concert | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2026-12-18",
+    "time": "6PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Music",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events/detail/the-snowman",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
+  },
+  {
     "id": "2c932fcd6e2c9982",
     "title": "Danger Bird: Neil Young Tribute & Grateful Allman Band Experience | The State Theatre",
     "venue": "The State Theatre",
@@ -356,7 +359,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "The State Theatre",
-    "driveMin": 30
+    "driveMin": 30,
+    "sources": [
+      "The State Theatre"
+    ]
   },
   {
     "id": "9e5d79a960212fdb",
@@ -395,7 +401,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Workhouse Arts Center",
-    "driveMin": 35
+    "driveMin": 35,
+    "sources": [
+      "Workhouse Arts Center"
+    ]
   },
   {
     "id": "2664d2c72ef263fa",
@@ -413,7 +422,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Capital One Hall",
-    "driveMin": 25
+    "driveMin": 25,
+    "sources": [
+      "Capital One Hall"
+    ]
   },
   {
     "id": "4bd6012b98ccf0cf",
@@ -435,6 +447,42 @@
     "sources": [
       "Workhouse Arts Center"
     ]
+  },
+  {
+    "id": "900ef339be8e897f",
+    "title": "Debut Orchestra, String Ensemble & American Youth Philharmonic In Concert | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2026-12-20",
+    "time": "2PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Music",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events/detail/debut-orchestra-string-ensemble-american-youth-philharmonic-in-concert",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
+  },
+  {
+    "id": "cf42ea76e058b224",
+    "title": "Seasonal Serenade | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2026-12-20",
+    "time": "3PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events/detail/seasonal-serenade",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
   },
   {
     "id": "615cefcb33b0ab05",
@@ -584,6 +632,24 @@
     ]
   },
   {
+    "id": "c89e0ffb923dba61",
+    "title": "Camelot New Year’s Eve Performance — Workhouse Arts Center",
+    "venue": "Workhouse Arts Center",
+    "city": "Lorton",
+    "date": "2026-12-31",
+    "time": "8:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.workhousearts.org/calendar/camelot-f8sz8-9g2yg-wxjbt-jejj5-9p4pm-s2bfh-j9c3l-zlrds-p5tj6-66e59",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Workhouse Arts Center",
+    "driveMin": 35
+  },
+  {
     "id": "ee305e231371c369",
     "title": "A Magical Night In Old Town New Year's Eve Celebration - Winchester-Frederick County Convention & Visitors Bureau",
     "venue": "Winchester-area venue",
@@ -599,7 +665,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "3d18c9f0c0a7afea",
@@ -617,7 +686,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "0d03fd9f2eeecbc7",
@@ -677,7 +749,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "eff7b6e029e272ac",
@@ -716,7 +791,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "449bb734b1284bd1",
@@ -782,6 +860,45 @@
     ]
   },
   {
+    "id": "195ef148221062cd",
+    "title": "Agritourism Leadership and Advisory Group - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-05",
+    "time": "9:00 AM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/event/agritourism-leadership-and-advisory-group/2027-01-05/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
+  },
+  {
+    "id": "b86ae71f87d10f9e",
+    "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-05",
+    "time": "8:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/events/list/?hide_subsequent_recurrences=1",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
+  },
+  {
     "id": "81315fc4105f1117",
     "title": "Language Selection",
     "venue": "Fairfax County parks",
@@ -798,6 +915,24 @@
     "park": true,
     "source": "Fairfax County Park Authority",
     "driveMin": 10
+  },
+  {
+    "id": "d4a7e3b7ad709681",
+    "title": "Get The Led Out | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2027-01-08",
+    "time": "7PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events/detail/get-the-led-out-1",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
   },
   {
     "id": "1dd3e59af9beddda",
