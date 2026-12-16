@@ -1031,7 +1031,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": true,
     "source": "Fairfax County Park Authority",
-    "driveMin": 10
+    "driveMin": 10,
+    "sources": [
+      "Fairfax County Park Authority"
+    ]
   },
   {
     "id": "d89acf867cedb868",
@@ -1272,6 +1275,24 @@
     "sources": [
       "Fairfax County Park Authority"
     ]
+  },
+  {
+    "id": "cabc5b00f9871d4f",
+    "title": "Matt McCusker: The Healing Frequency Tour | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2027-01-22",
+    "time": "7PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events/detail/matt-mccusker-the-healing-frequency-tour",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
   },
   {
     "id": "793e93b03ba1834d",
