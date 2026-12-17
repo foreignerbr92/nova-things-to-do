@@ -242,27 +242,6 @@
     ]
   },
   {
-    "id": "0b2f15ce515354d5",
-    "title": "Language Selection",
-    "venue": "Fairfax County parks",
-    "city": "Fairfax County",
-    "date": "2026-12-16",
-    "time": "9:30AM",
-    "price": null,
-    "priceType": null,
-    "cat": "Park Event",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.fairfaxcounty.gov/events/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": true,
-    "source": "Fairfax County Park Authority",
-    "driveMin": 10,
-    "sources": [
-      "Fairfax County Park Authority"
-    ]
-  },
-  {
     "id": "6eabf086228147a3",
     "title": "Events | Capital One Hall",
     "venue": "Capital One Hall",
