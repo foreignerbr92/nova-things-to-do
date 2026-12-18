@@ -176,28 +176,6 @@
     ]
   },
   {
-    "id": "4549574d0f91a7ef",
-    "title": "Creative Cauldron Stage Presents: 2026 Holiday Cabaret Series",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-06",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/creative-cauldron-stage-presents-2026-holiday-cabaret-series/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-17",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
     "id": "26d57f47ca8f0e36",
     "title": "Winter Wonderland: PWAS Member Art Exhibition",
     "venue": "Fairfax-area venue",
@@ -240,6 +218,25 @@
     "sources": [
       "ArtsFairfax"
     ]
+  },
+  {
+    "id": "04e18435e78df8e7",
+    "title": "CFTC presents White Christmas",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-11",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/cftc-presents-white-christmas/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-19"
   },
   {
     "id": "6eabf086228147a3",
@@ -387,6 +384,24 @@
     "sources": [
       "Capital One Hall"
     ]
+  },
+  {
+    "id": "dec2e51a77983abb",
+    "title": "Group Sales | Capital One Hall | Tysons, VA | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2026-12-19",
+    "time": "8PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events-tickets/group-sales",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
   },
   {
     "id": "4bd6012b98ccf0cf",
@@ -1271,7 +1286,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Capital One Hall",
-    "driveMin": 25
+    "driveMin": 25,
+    "sources": [
+      "Capital One Hall"
+    ]
   },
   {
     "id": "793e93b03ba1834d",
