@@ -220,148 +220,6 @@
     ]
   },
   {
-    "id": "04e18435e78df8e7",
-    "title": "CFTC presents White Christmas",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-11",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/cftc-presents-white-christmas/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-19",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
-    "id": "2664d2c72ef263fa",
-    "title": "A Home For The Holidays | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-12-19",
-    "time": "6PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.capitalonehall.com/events/detail/a-home-for-the-holidays",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25,
-    "sources": [
-      "Capital One Hall"
-    ]
-  },
-  {
-    "id": "9066d62a0fe60da6",
-    "title": "Events | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-12-19",
-    "time": "6PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.capitalonehall.com/events-tickets",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25,
-    "sources": [
-      "Capital One Hall"
-    ]
-  },
-  {
-    "id": "dec2e51a77983abb",
-    "title": "Group Sales | Capital One Hall | Tysons, VA | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-12-19",
-    "time": "8PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.capitalonehall.com/events-tickets/group-sales",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25,
-    "sources": [
-      "Capital One Hall"
-    ]
-  },
-  {
-    "id": "bcaf33857564e2bf",
-    "title": "Events | The State Theatre",
-    "venue": "The State Theatre",
-    "city": "Falls Church",
-    "date": "2026-12-19",
-    "time": "8:30 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Theatre",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.thestatetheatre.com/events",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "The State Theatre",
-    "driveMin": 30
-  },
-  {
-    "id": "4bd6012b98ccf0cf",
-    "title": "Camelot",
-    "venue": "Workhouse Arts Center",
-    "city": "Lorton",
-    "date": "2026-12-19",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.workhousearts.org/calendar",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Workhouse Arts Center",
-    "driveMin": 35,
-    "sources": [
-      "Workhouse Arts Center"
-    ]
-  },
-  {
-    "id": "611e68baa1812f0f",
-    "title": "Events Calendar — Workhouse Arts Center",
-    "venue": "Workhouse Arts Center",
-    "city": "Lorton",
-    "date": "2026-12-19",
-    "time": "8:00 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.workhousearts.org/calendar",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Workhouse Arts Center",
-    "driveMin": 35
-  },
-  {
     "id": "900ef339be8e897f",
     "title": "Debut Orchestra, String Ensemble & American Youth Philharmonic In Concert | Capital One Hall",
     "venue": "Capital One Hall",
@@ -465,6 +323,24 @@
     "sources": [
       "The Birchmere"
     ]
+  },
+  {
+    "id": "684f5babd3a4f3bd",
+    "title": "Events | The State Theatre",
+    "venue": "The State Theatre",
+    "city": "Falls Church",
+    "date": "2026-12-26",
+    "time": "8:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Theatre",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.thestatetheatre.com/events",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The State Theatre",
+    "driveMin": 30
   },
   {
     "id": "6357f56002720b80",
@@ -633,6 +509,24 @@
     "sources": [
       "Winchester-Frederick County CVB"
     ]
+  },
+  {
+    "id": "3a47d29048400e86",
+    "title": "New Years Eve with Violino Ristorante Italiano - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2026-12-31",
+    "time": "9:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/event/new-years-eve-with-violino-ristorante-italiano/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
   },
   {
     "id": "ef57e7e648632275",
