@@ -66,28 +66,6 @@
     ]
   },
   {
-    "id": "d5c6aefdbde25cf9",
-    "title": "The Tall Girls, by Meg Miroshnik",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-03",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/the-tall-girls-by-meg-miroshnik/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-20",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
     "id": "f339bd27f29504bd",
     "title": "“Paint Bethesda” Exhibition",
     "venue": "Fairfax-area venue",
@@ -110,28 +88,6 @@
     ]
   },
   {
-    "id": "2ba8c0862accd014",
-    "title": "Del Ray Artisans 31st Annual Fine Art & Fine Craft Holiday MarketFirst 3 Weekends in December 2026",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-04",
-    "time": "See official listing",
-    "price": 0,
-    "priceType": "fixed",
-    "cat": "Arts & Market",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/del-ray-artisans-31st-annual-fine-art-fine-craft-holiday-marketfirst-3-weekends-in-december-2026/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-20",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
     "id": "f644c49c01f9942f",
     "title": "Gallery B Presents “Cathedral of Silence” by Kee Woo Rhee",
     "venue": "Fairfax-area venue",
@@ -149,28 +105,6 @@
     "source": "ArtsFairfax",
     "driveMin": 10,
     "end": "2027-01-03",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
-    "id": "52f20526d1ce77a3",
-    "title": "Madeline’s Christmas",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-04",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/madelines-christmas-2/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-20",
     "sources": [
       "ArtsFairfax"
     ]
@@ -220,109 +154,99 @@
     ]
   },
   {
-    "id": "900ef339be8e897f",
-    "title": "Debut Orchestra, String Ensemble & American Youth Philharmonic In Concert | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-12-20",
-    "time": "2PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Music",
+    "id": "7d778c950311b6c4",
+    "title": "Manassas Ballet Theatre presents “Nutcracker”",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-16",
+    "time": "See official listing",
+    "price": 50.0,
+    "priceType": "fixed",
+    "cat": "Theatre",
     "deal": false,
     "verified": true,
-    "url": "https://www.capitalonehall.com/events/detail/debut-orchestra-string-ensemble-american-youth-philharmonic-in-concert",
+    "url": "https://artsfairfax.org/event/manassas-ballet-theatre-presents-nutcracker/",
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25,
-    "sources": [
-      "Capital One Hall"
-    ]
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-23"
   },
   {
-    "id": "cf42ea76e058b224",
-    "title": "Seasonal Serenade | Capital One Hall",
-    "venue": "Capital One Hall",
-    "city": "Tysons",
-    "date": "2026-12-20",
-    "time": "3PM",
+    "id": "a3f4d80c64bb7ffb",
+    "title": "A Cultural Effect – Art Exhibition at Athenaeum Gallery 12/17/2026 – 01/24/2027",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-17",
+    "time": "See official listing",
     "price": null,
     "priceType": null,
-    "cat": "Experience",
+    "cat": "Arts & Market",
     "deal": false,
     "verified": true,
-    "url": "https://www.capitalonehall.com/events/detail/seasonal-serenade",
+    "url": "https://artsfairfax.org/event/a-cultural-effect-art-exhibition-at-athenaeum-gallery-12-17-2026-01-24-2027/",
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
-    "source": "Capital One Hall",
-    "driveMin": 25,
-    "sources": [
-      "Capital One Hall"
-    ]
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2027-01-24"
   },
   {
-    "id": "615cefcb33b0ab05",
-    "title": "Camelot",
-    "venue": "Workhouse Arts Center",
-    "city": "Lorton",
-    "date": "2026-12-20",
+    "id": "065049dad384defc",
+    "title": "The Workhouse Arts Center Presents Camelot",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-18",
     "time": "See official listing",
     "price": null,
     "priceType": null,
     "cat": "Experience",
     "deal": false,
     "verified": true,
-    "url": "https://www.workhousearts.org/calendar",
+    "url": "https://artsfairfax.org/event/the-workhouse-arts-center-presents-camelot/",
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
-    "source": "Workhouse Arts Center",
-    "driveMin": 35,
-    "sources": [
-      "Workhouse Arts Center"
-    ]
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2027-01-17"
   },
   {
-    "id": "8b572afda5693d8d",
-    "title": "Sound Bath - Purpose",
-    "venue": "Workhouse Arts Center",
-    "city": "Lorton",
-    "date": "2026-12-20",
+    "id": "d089e93885fc6219",
+    "title": "Handel’s Messiah Singalong",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-22",
+    "time": "See official listing",
+    "price": 0,
+    "priceType": "fixed",
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/handels-messiah-singalong/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-22"
+  },
+  {
+    "id": "db40917d3ea75882",
+    "title": "Performing Arts Movie: Matthew Bourne’s “Cinderella”",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-22",
     "time": "See official listing",
     "price": null,
     "priceType": null,
     "cat": "Experience",
     "deal": false,
     "verified": true,
-    "url": "https://www.workhousearts.org/calendar",
+    "url": "https://artsfairfax.org/event/performing-arts-movie-hansel-and-gretel/",
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
-    "source": "Workhouse Arts Center",
-    "driveMin": 35,
-    "sources": [
-      "Workhouse Arts Center"
-    ]
-  },
-  {
-    "id": "7240a2e26e25d661",
-    "title": "LUTHER RELIVES “Holiday Show” Featuring WILLIAM “SMOOTH” WARDLAW",
-    "venue": "The Birchmere",
-    "city": "Alexandria",
-    "date": "2026-12-20",
-    "time": "7:30 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.birchmere.com/events/luther-relives-holiday-show-featuring-william-smooth-wardlaw/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "The Birchmere",
-    "driveMin": 40,
-    "sources": [
-      "The Birchmere"
-    ]
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-22"
   },
   {
     "id": "684f5babd3a4f3bd",
@@ -340,7 +264,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "The State Theatre",
-    "driveMin": 30
+    "driveMin": 30,
+    "sources": [
+      "The State Theatre"
+    ]
   },
   {
     "id": "6357f56002720b80",
@@ -383,6 +310,24 @@
     "sources": [
       "Workhouse Arts Center"
     ]
+  },
+  {
+    "id": "e6f7c18b1e030803",
+    "title": "Events Calendar — Workhouse Arts Center",
+    "venue": "Workhouse Arts Center",
+    "city": "Lorton",
+    "date": "2026-12-26",
+    "time": "2:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.workhousearts.org/calendar",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Workhouse Arts Center",
+    "driveMin": 35
   },
   {
     "id": "d431ad06ba32a46c",
@@ -526,7 +471,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "ef57e7e648632275",
@@ -716,6 +664,24 @@
     "sources": [
       "Winchester-Frederick County CVB"
     ]
+  },
+  {
+    "id": "7007ae85f6e8e490",
+    "title": "NYE December 31, ... Read more January 2027 Tue 5 Agritourism Leadership and Advisory Group",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-05",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/events/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
   },
   {
     "id": "81315fc4105f1117",
