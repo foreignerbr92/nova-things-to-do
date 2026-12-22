@@ -66,28 +66,6 @@
     ]
   },
   {
-    "id": "f339bd27f29504bd",
-    "title": "“Paint Bethesda” Exhibition",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-03",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Arts & Market",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/paint-bethesda-exhibition/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-21",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
     "id": "f644c49c01f9942f",
     "title": "Gallery B Presents “Cathedral of Silence” by Kee Woo Rhee",
     "venue": "Fairfax-area venue",
@@ -170,7 +148,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-23"
+    "end": "2026-12-23",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "a3f4d80c64bb7ffb",
@@ -189,7 +170,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2027-01-24"
+    "end": "2027-01-24",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "065049dad384defc",
@@ -208,7 +192,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2027-01-17"
+    "end": "2027-01-17",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "d089e93885fc6219",
@@ -227,7 +214,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-22"
+    "end": "2026-12-22",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "db40917d3ea75882",
@@ -246,7 +236,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-22"
+    "end": "2026-12-22",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "684f5babd3a4f3bd",
@@ -327,7 +320,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Workhouse Arts Center",
-    "driveMin": 35
+    "driveMin": 35,
+    "sources": [
+      "Workhouse Arts Center"
+    ]
   },
   {
     "id": "d431ad06ba32a46c",
@@ -681,7 +677,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "81315fc4105f1117",
