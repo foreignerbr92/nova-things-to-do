@@ -110,28 +110,6 @@
     ]
   },
   {
-    "id": "b37a13cc4205e307",
-    "title": "Holiday Art Market Opens at Nepenthe Gallery",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-10",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Arts & Market",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/holiday-art-market-opens-at-nepenthe-gallery/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-22",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
     "id": "7d778c950311b6c4",
     "title": "Manassas Ballet Theatre presents “Nutcracker”",
     "venue": "Fairfax-area venue",
@@ -198,48 +176,58 @@
     ]
   },
   {
-    "id": "d089e93885fc6219",
-    "title": "Handel’s Messiah Singalong",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-22",
-    "time": "See official listing",
+    "id": "abed29019f5c9fd3",
+    "title": "comedy club in Arlington, VA Home Calendar Map & Parking Menu FAQs View More Elf",
+    "venue": "Arlington Cinema & Drafthouse",
+    "city": "Arlington",
+    "date": "2026-12-23",
+    "time": "7:00PM",
+    "price": 0,
+    "priceType": "fixed",
+    "cat": "Comedy",
+    "deal": false,
+    "verified": true,
+    "url": "https://arlingtondrafthouse.com/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Arlington Cinema & Drafthouse",
+    "driveMin": 35
+  },
+  {
+    "id": "a55e62a7428b690a",
+    "title": "Fast Checkout Die Hard",
+    "venue": "Arlington Cinema & Drafthouse",
+    "city": "Arlington",
+    "date": "2026-12-24",
+    "time": "9:30PM",
     "price": 0,
     "priceType": "fixed",
     "cat": "Experience",
     "deal": false,
     "verified": true,
-    "url": "https://artsfairfax.org/event/handels-messiah-singalong/",
+    "url": "https://arlingtondrafthouse.com/",
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-22",
-    "sources": [
-      "ArtsFairfax"
-    ]
+    "source": "Arlington Cinema & Drafthouse",
+    "driveMin": 35
   },
   {
-    "id": "db40917d3ea75882",
-    "title": "Performing Arts Movie: Matthew Bourne’s “Cinderella”",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-22",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
+    "id": "c2d433ddd4339e62",
+    "title": "Fast Checkout It's A Wonderful Life 80th Anniversary",
+    "venue": "Arlington Cinema & Drafthouse",
+    "city": "Arlington",
+    "date": "2026-12-24",
+    "time": "7:00PM",
+    "price": 0,
+    "priceType": "fixed",
     "cat": "Experience",
     "deal": false,
     "verified": true,
-    "url": "https://artsfairfax.org/event/performing-arts-movie-hansel-and-gretel/",
+    "url": "https://arlingtondrafthouse.com/",
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-22",
-    "sources": [
-      "ArtsFairfax"
-    ]
+    "source": "Arlington Cinema & Drafthouse",
+    "driveMin": 35
   },
   {
     "id": "684f5babd3a4f3bd",
@@ -326,6 +314,25 @@
     ]
   },
   {
+    "id": "9e4f2b5d1844a849",
+    "title": "Virginia Ballet Company and School presents The Nutcracker",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-27",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/virginia-ballet-company-and-school-presents-the-nutcracker/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-29"
+  },
+  {
     "id": "d431ad06ba32a46c",
     "title": "Camelot",
     "venue": "Workhouse Arts Center",
@@ -366,6 +373,25 @@
     "sources": [
       "NOVA Parks"
     ]
+  },
+  {
+    "id": "61ce65aeaa63e217",
+    "title": "First Night Alexandria 2026",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2026-12-31",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/first-night-alexandria-2026/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2026-12-31"
   },
   {
     "id": "c89e0ffb923dba61",
@@ -578,6 +604,24 @@
     ]
   },
   {
+    "id": "eb1f2a9a96ec1cbc",
+    "title": "Fast Checkout Randolph & his People",
+    "venue": "Arlington Cinema & Drafthouse",
+    "city": "Arlington",
+    "date": "2027-01-02",
+    "time": "8:00PM",
+    "price": 0,
+    "priceType": "fixed",
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://arlingtondrafthouse.com/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Arlington Cinema & Drafthouse",
+    "driveMin": 35
+  },
+  {
     "id": "c1bab4f3e46f8ab1",
     "title": "Private Event | The State Theatre",
     "venue": "The State Theatre",
@@ -618,6 +662,25 @@
     "sources": [
       "Workhouse Arts Center"
     ]
+  },
+  {
+    "id": "1cbeb84b18b51409",
+    "title": "Social Ballroom & Latin Dance Class",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2027-01-04",
+    "time": "See official listing",
+    "price": 160.0,
+    "priceType": "starting",
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/social-ballroom-latin-dance-class/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2027-03-01"
   },
   {
     "id": "195ef148221062cd",
@@ -701,6 +764,27 @@
     "driveMin": 10
   },
   {
+    "id": "0a45c3a2c6e6353b",
+    "title": "Events | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2027-01-08",
+    "time": "7PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events-tickets",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25,
+    "sources": [
+      "Capital One Hall"
+    ]
+  },
+  {
     "id": "d4a7e3b7ad709681",
     "title": "Get The Led Out | Capital One Hall",
     "venue": "Capital One Hall",
@@ -720,6 +804,24 @@
     "sources": [
       "Capital One Hall"
     ]
+  },
+  {
+    "id": "a644f6c065c28926",
+    "title": "Paris Sashay & Friends | Arlington Drafthouse",
+    "venue": "Arlington Cinema & Drafthouse",
+    "city": "Arlington",
+    "date": "2027-01-08",
+    "time": "8:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://arlingtondrafthouse.com/shows/paris-sashay-friends",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Arlington Cinema & Drafthouse",
+    "driveMin": 35
   },
   {
     "id": "1dd3e59af9beddda",
@@ -846,6 +948,45 @@
     "sources": [
       "GMU Center for the Arts"
     ]
+  },
+  {
+    "id": "3d3ad8550e4d5bf5",
+    "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-15",
+    "time": "8:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/events/list/?hide_subsequent_recurrences=1",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
+  },
+  {
+    "id": "3f6e4e6516438dcc",
+    "title": "Night Wave: New Wave Night ft. DJ Dal at Bright Box - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-15",
+    "time": "8 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/event/night-wave-new-wave-night-ft-dj-dal-at-bright-box/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
   },
   {
     "id": "ecb278badd6e71bc",
@@ -1088,6 +1229,24 @@
     ]
   },
   {
+    "id": "a8a3366977cbaf94",
+    "title": "Language Selection",
+    "venue": "Fairfax County parks",
+    "city": "Fairfax County",
+    "date": "2027-01-27",
+    "time": "5:00PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Park Event",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.fairfaxcounty.gov/events/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": true,
+    "source": "Fairfax County Park Authority",
+    "driveMin": 10
+  },
+  {
     "id": "793e93b03ba1834d",
     "title": "al",
     "venue": "NextStop Theatre",
@@ -1153,6 +1312,42 @@
     ]
   },
   {
+    "id": "ce1eee94e2d977ea",
+    "title": "Twilight in Concert | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2027-02-05",
+    "time": "6:30PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Music",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events/detail/twilight",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
+  },
+  {
+    "id": "63ffa41cddee084e",
+    "title": "Girlfriend In A Coma: A Tribute to Morrissey and The Smiths | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2027-02-06",
+    "time": "7:00PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Music",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events/detail/girlfriend-in-a-coma-2",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
+  },
+  {
     "id": "57072e570a6eedb2",
     "title": "Lucy Burns Museum Galentine's EqualiTEA",
     "venue": "Workhouse Arts Center",
@@ -1214,6 +1409,24 @@
     "sources": [
       "Fauquier Community Theatre"
     ]
+  },
+  {
+    "id": "194ecbd1b83d7d9f",
+    "title": "Group Sales | Capital One Hall | Tysons, VA | Capital One Hall",
+    "venue": "Capital One Hall",
+    "city": "Tysons",
+    "date": "2027-02-12",
+    "time": "8PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.capitalonehall.com/events-tickets/group-sales",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Capital One Hall",
+    "driveMin": 25
   },
   {
     "id": "26e89c1ecad916ae",
