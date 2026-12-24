@@ -110,28 +110,6 @@
     ]
   },
   {
-    "id": "7d778c950311b6c4",
-    "title": "Manassas Ballet Theatre presents “Nutcracker”",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-16",
-    "time": "See official listing",
-    "price": 50.0,
-    "priceType": "fixed",
-    "cat": "Theatre",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/manassas-ballet-theatre-presents-nutcracker/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-23",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
     "id": "a3f4d80c64bb7ffb",
     "title": "A Cultural Effect – Art Exhibition at Athenaeum Gallery 12/17/2026 – 01/24/2027",
     "venue": "Fairfax-area venue",
@@ -176,21 +154,21 @@
     ]
   },
   {
-    "id": "abed29019f5c9fd3",
-    "title": "comedy club in Arlington, VA Home Calendar Map & Parking Menu FAQs View More Elf",
-    "venue": "Arlington Cinema & Drafthouse",
-    "city": "Arlington",
-    "date": "2026-12-23",
-    "time": "7:00PM",
-    "price": 0,
-    "priceType": "fixed",
-    "cat": "Comedy",
+    "id": "d1fdfea9bc59dd9e",
+    "title": "Events",
+    "venue": "NOVA Parks",
+    "city": "Northern Virginia",
+    "date": "2026-12-24",
+    "time": "10AM",
+    "price": null,
+    "priceType": null,
+    "cat": "Park Event",
     "deal": false,
     "verified": true,
-    "url": "https://arlingtondrafthouse.com/",
+    "url": "https://www.novaparks.com/events/event-calendar",
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Arlington Cinema & Drafthouse",
+    "park": true,
+    "source": "NOVA Parks",
     "driveMin": 35
   },
   {
@@ -227,6 +205,24 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Arlington Cinema & Drafthouse",
+    "driveMin": 35
+  },
+  {
+    "id": "a590bc67d0e4c49b",
+    "title": "Things To Do",
+    "venue": "NOVA Parks",
+    "city": "Northern Virginia",
+    "date": "2026-12-24",
+    "time": "10AM",
+    "price": null,
+    "priceType": null,
+    "cat": "Park Event",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.novaparks.com/things-to-do",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": true,
+    "source": "NOVA Parks",
     "driveMin": 35
   },
   {
@@ -330,7 +326,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-29"
+    "end": "2026-12-29",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "d431ad06ba32a46c",
@@ -391,7 +390,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2026-12-31"
+    "end": "2026-12-31",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "c89e0ffb923dba61",
@@ -478,6 +480,24 @@
     ]
   },
   {
+    "id": "0ea10bf6f24b8afe",
+    "title": "Feast of the Seven Fishes at Bistro Sojo - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2026-12-31",
+    "time": "5:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/event/feast-of-the-seven-fishes-at-bistro-sojo/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
+  },
+  {
     "id": "3a47d29048400e86",
     "title": "New Years Eve with Violino Ristorante Italiano - Winchester-Frederick County Convention & Visitors Bureau",
     "venue": "Winchester-area venue",
@@ -518,6 +538,24 @@
     "sources": [
       "Winchester-Frederick County CVB"
     ]
+  },
+  {
+    "id": "67903cbefb83114d",
+    "title": "Whiskey Wednesday Guided Tasting with Dan at Vault & Cellar - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2026-12-31",
+    "time": "6:00 PM",
+    "price": 52.0,
+    "priceType": "fixed",
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/event/whiskey-wednesday-guided-tasting-with-dan-at-vault-cellar/2026-12-30/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
   },
   {
     "id": "aeb70a3e9b7fed99",
@@ -680,7 +718,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2027-03-01"
+    "end": "2027-03-01",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "195ef148221062cd",
@@ -761,7 +802,29 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": true,
     "source": "Fairfax County Park Authority",
-    "driveMin": 10
+    "driveMin": 10,
+    "sources": [
+      "Fairfax County Park Authority"
+    ]
+  },
+  {
+    "id": "4c22c3e2080543fc",
+    "title": "Setting the Scene Writing Workshop",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2027-01-06",
+    "time": "See official listing",
+    "price": 35.0,
+    "priceType": "starting",
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/setting-the-scene-writing-workshop/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2027-01-06"
   },
   {
     "id": "0a45c3a2c6e6353b",
@@ -986,7 +1049,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "ecb278badd6e71bc",
