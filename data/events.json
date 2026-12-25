@@ -154,78 +154,6 @@
     ]
   },
   {
-    "id": "d1fdfea9bc59dd9e",
-    "title": "Events",
-    "venue": "NOVA Parks",
-    "city": "Northern Virginia",
-    "date": "2026-12-24",
-    "time": "10AM",
-    "price": null,
-    "priceType": null,
-    "cat": "Park Event",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.novaparks.com/events/event-calendar",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": true,
-    "source": "NOVA Parks",
-    "driveMin": 35
-  },
-  {
-    "id": "a55e62a7428b690a",
-    "title": "Fast Checkout Die Hard",
-    "venue": "Arlington Cinema & Drafthouse",
-    "city": "Arlington",
-    "date": "2026-12-24",
-    "time": "9:30PM",
-    "price": 0,
-    "priceType": "fixed",
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://arlingtondrafthouse.com/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Arlington Cinema & Drafthouse",
-    "driveMin": 35
-  },
-  {
-    "id": "c2d433ddd4339e62",
-    "title": "Fast Checkout It's A Wonderful Life 80th Anniversary",
-    "venue": "Arlington Cinema & Drafthouse",
-    "city": "Arlington",
-    "date": "2026-12-24",
-    "time": "7:00PM",
-    "price": 0,
-    "priceType": "fixed",
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://arlingtondrafthouse.com/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Arlington Cinema & Drafthouse",
-    "driveMin": 35
-  },
-  {
-    "id": "a590bc67d0e4c49b",
-    "title": "Things To Do",
-    "venue": "NOVA Parks",
-    "city": "Northern Virginia",
-    "date": "2026-12-24",
-    "time": "10AM",
-    "price": null,
-    "priceType": null,
-    "cat": "Park Event",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.novaparks.com/things-to-do",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": true,
-    "source": "NOVA Parks",
-    "driveMin": 35
-  },
-  {
     "id": "684f5babd3a4f3bd",
     "title": "Events | The State Theatre",
     "venue": "The State Theatre",
@@ -498,6 +426,42 @@
     "driveMin": 75
   },
   {
+    "id": "1153b2ce2ca92f82",
+    "title": "George Washington Hotel New Year's Eve Concert - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2026-12-31",
+    "time": "8:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Music",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/event/george-washington-hotel-new-years-eve-concert/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
+  },
+  {
+    "id": "67e0954a7a2dbb6c",
+    "title": "Holiday Tours at Belle Grove Plantation - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2026-12-31",
+    "time": "6:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/event/holiday-tours-at-belle-grove-plantation/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
+  },
+  {
     "id": "3a47d29048400e86",
     "title": "New Years Eve with Violino Ristorante Italiano - Winchester-Frederick County Convention & Visitors Bureau",
     "venue": "Winchester-area venue",
@@ -555,7 +519,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "aeb70a3e9b7fed99",
@@ -657,7 +624,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Arlington Cinema & Drafthouse",
-    "driveMin": 35
+    "driveMin": 35,
+    "sources": [
+      "Arlington Cinema & Drafthouse"
+    ]
   },
   {
     "id": "c1bab4f3e46f8ab1",
@@ -884,7 +854,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Arlington Cinema & Drafthouse",
-    "driveMin": 35
+    "driveMin": 35,
+    "sources": [
+      "Arlington Cinema & Drafthouse"
+    ]
   },
   {
     "id": "1dd3e59af9beddda",
@@ -950,6 +923,24 @@
     ]
   },
   {
+    "id": "a8c1abaed29368c8",
+    "title": "4 shows See all dates Family Magic & Comedy w/ The Great Zucchini and Abracadabra Alex",
+    "venue": "Arlington Cinema & Drafthouse",
+    "city": "Arlington",
+    "date": "2027-01-10",
+    "time": "10:00AM",
+    "price": 0,
+    "priceType": "fixed",
+    "cat": "Comedy",
+    "deal": false,
+    "verified": true,
+    "url": "https://arlingtondrafthouse.com/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Arlington Cinema & Drafthouse",
+    "driveMin": 35
+  },
+  {
     "id": "ccdad844b3ca4015",
     "title": "Camelot",
     "venue": "Workhouse Arts Center",
@@ -990,6 +981,24 @@
     "sources": [
       "Fairfax County Park Authority"
     ]
+  },
+  {
+    "id": "27611d0b8477a400",
+    "title": "Fast Checkout Steven Rogers",
+    "venue": "Arlington Cinema & Drafthouse",
+    "city": "Arlington",
+    "date": "2027-01-14",
+    "time": "7:00PM",
+    "price": 0,
+    "priceType": "fixed",
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://arlingtondrafthouse.com/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Arlington Cinema & Drafthouse",
+    "driveMin": 35
   },
   {
     "id": "d89acf867cedb868",
@@ -1076,6 +1085,45 @@
     ]
   },
   {
+    "id": "1262283feac2cdfb",
+    "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-16",
+    "time": "8:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/events/list/?hide_subsequent_recurrences=1",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
+  },
+  {
+    "id": "fb7a9ccb53120e1d",
+    "title": "January Indoor Pop-Up Vendor Market at Moon Phased - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-16",
+    "time": "11 AM",
+    "price": null,
+    "priceType": null,
+    "cat": "Arts & Market",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/event/january-indoor-pop-up-vendor-market-at-moon-phased/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
+  },
+  {
     "id": "e7173afb20ec255b",
     "title": "Camelot",
     "venue": "Workhouse Arts Center",
@@ -1095,6 +1143,24 @@
     "sources": [
       "Workhouse Arts Center"
     ]
+  },
+  {
+    "id": "49200f0283d5c4c4",
+    "title": "Fast Checkout Desi Alexander",
+    "venue": "Arlington Cinema & Drafthouse",
+    "city": "Arlington",
+    "date": "2027-01-17",
+    "time": "7:00PM",
+    "price": 0,
+    "priceType": "fixed",
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://arlingtondrafthouse.com/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Arlington Cinema & Drafthouse",
+    "driveMin": 35
   },
   {
     "id": "9b5f947e2f706ee5",
