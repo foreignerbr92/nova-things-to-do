@@ -441,7 +441,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "67e0954a7a2dbb6c",
@@ -459,7 +462,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "3a47d29048400e86",
@@ -794,7 +800,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2027-01-06"
+    "end": "2027-01-06",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "0a45c3a2c6e6353b",
@@ -938,7 +947,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Arlington Cinema & Drafthouse",
-    "driveMin": 35
+    "driveMin": 35,
+    "sources": [
+      "Arlington Cinema & Drafthouse"
+    ]
   },
   {
     "id": "ccdad844b3ca4015",
@@ -998,7 +1010,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Arlington Cinema & Drafthouse",
-    "driveMin": 35
+    "driveMin": 35,
+    "sources": [
+      "Arlington Cinema & Drafthouse"
+    ]
   },
   {
     "id": "d89acf867cedb868",
@@ -1121,7 +1136,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "e7173afb20ec255b",
@@ -1160,7 +1178,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Arlington Cinema & Drafthouse",
-    "driveMin": 35
+    "driveMin": 35,
+    "sources": [
+      "Arlington Cinema & Drafthouse"
+    ]
   },
   {
     "id": "9b5f947e2f706ee5",
