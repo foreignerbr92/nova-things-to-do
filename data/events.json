@@ -154,42 +154,6 @@
     ]
   },
   {
-    "id": "6319db2e7cd1fd71",
-    "title": "Events",
-    "venue": "NOVA Parks",
-    "city": "Northern Virginia",
-    "date": "2026-12-28",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Park Event",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.novaparks.com/events/event-calendar",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": true,
-    "source": "NOVA Parks",
-    "driveMin": 35
-  },
-  {
-    "id": "6ebe1bf5001a60fa",
-    "title": "Things To Do",
-    "venue": "NOVA Parks",
-    "city": "Northern Virginia",
-    "date": "2026-12-28",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Park Event",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.novaparks.com/things-to-do",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": true,
-    "source": "NOVA Parks",
-    "driveMin": 35
-  },
-  {
     "id": "bb63d90f76d418d3",
     "title": "Language Selection",
     "venue": "Fairfax County parks",
@@ -205,7 +169,46 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": true,
     "source": "Fairfax County Park Authority",
-    "driveMin": 10
+    "driveMin": 10,
+    "sources": [
+      "Fairfax County Park Authority"
+    ]
+  },
+  {
+    "id": "be1bdd7c312b4ca6",
+    "title": "Events",
+    "venue": "NOVA Parks",
+    "city": "Northern Virginia",
+    "date": "2026-12-29",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Park Event",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.novaparks.com/events/event-calendar",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": true,
+    "source": "NOVA Parks",
+    "driveMin": 35
+  },
+  {
+    "id": "f4d8d16fa47ac740",
+    "title": "Things To Do",
+    "venue": "NOVA Parks",
+    "city": "Northern Virginia",
+    "date": "2026-12-29",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Park Event",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.novaparks.com/things-to-do",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": true,
+    "source": "NOVA Parks",
+    "driveMin": 35
   },
   {
     "id": "e4d5d6d7bc52e3a3",
@@ -578,7 +581,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Workhouse Arts Center",
-    "driveMin": 35
+    "driveMin": 35,
+    "sources": [
+      "Workhouse Arts Center"
+    ]
   },
   {
     "id": "eb1f2a9a96ec1cbc",
@@ -702,7 +708,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Franklin Park Arts Center",
-    "driveMin": 50
+    "driveMin": 50,
+    "sources": [
+      "Franklin Park Arts Center"
+    ]
   },
   {
     "id": "d57edf22fa189116",
@@ -720,7 +729,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Franklin Park Arts Center",
-    "driveMin": 50
+    "driveMin": 50,
+    "sources": [
+      "Franklin Park Arts Center"
+    ]
   },
   {
     "id": "195ef148221062cd",
@@ -977,6 +989,24 @@
     ]
   },
   {
+    "id": "2f7fbddb461448d9",
+    "title": "Handley Library Behind-the-Scenes Tour - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-09",
+    "time": "11:00 AM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/event/handley-library-behind-the-scenes-tour-2/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
+  },
+  {
     "id": "a8c1abaed29368c8",
     "title": "4 shows See all dates Family Magic & Comedy w/ The Great Zucchini and Abracadabra Alex",
     "venue": "Arlington Cinema & Drafthouse",
@@ -1122,6 +1152,24 @@
     "sources": [
       "Winchester-Frederick County CVB"
     ]
+  },
+  {
+    "id": "04885e8a869ca903",
+    "title": "the mysterious well beneath ... Read more Fri 15 Night Wave: New Wave Night ft. DJ Dal at Bright Box",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-15",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/events/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
   },
   {
     "id": "ecb278badd6e71bc",
