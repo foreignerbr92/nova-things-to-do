@@ -132,85 +132,6 @@
     ]
   },
   {
-    "id": "9e4f2b5d1844a849",
-    "title": "Virginia Ballet Company and School presents The Nutcracker",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-27",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/virginia-ballet-company-and-school-presents-the-nutcracker/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-29",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
-    "id": "bb63d90f76d418d3",
-    "title": "Language Selection",
-    "venue": "Fairfax County parks",
-    "city": "Fairfax County",
-    "date": "2026-12-29",
-    "time": "7:00PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Park Event",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.fairfaxcounty.gov/events/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": true,
-    "source": "Fairfax County Park Authority",
-    "driveMin": 10,
-    "sources": [
-      "Fairfax County Park Authority"
-    ]
-  },
-  {
-    "id": "be1bdd7c312b4ca6",
-    "title": "Events",
-    "venue": "NOVA Parks",
-    "city": "Northern Virginia",
-    "date": "2026-12-29",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Park Event",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.novaparks.com/events/event-calendar",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": true,
-    "source": "NOVA Parks",
-    "driveMin": 35
-  },
-  {
-    "id": "f4d8d16fa47ac740",
-    "title": "Things To Do",
-    "venue": "NOVA Parks",
-    "city": "Northern Virginia",
-    "date": "2026-12-29",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Park Event",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.novaparks.com/things-to-do",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": true,
-    "source": "NOVA Parks",
-    "driveMin": 35
-  },
-  {
     "id": "e4d5d6d7bc52e3a3",
     "title": "Bright Nights",
     "venue": "NOVA Parks",
@@ -294,6 +215,24 @@
     "sources": [
       "Workhouse Arts Center"
     ]
+  },
+  {
+    "id": "bf17ae7adb362102",
+    "title": "Home Calendar Map & Parking Menu FAQs View More NYE Comedy Show Produced by Benny Nwokeabia",
+    "venue": "Arlington Cinema & Drafthouse",
+    "city": "Arlington",
+    "date": "2026-12-31",
+    "time": "7:00PM",
+    "price": 0,
+    "priceType": "fixed",
+    "cat": "Comedy",
+    "deal": false,
+    "verified": true,
+    "url": "https://arlingtondrafthouse.com/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Arlington Cinema & Drafthouse",
+    "driveMin": 35
   },
   {
     "id": "ee305e231371c369",
@@ -543,6 +482,24 @@
     "sources": [
       "Winchester-Frederick County CVB"
     ]
+  },
+  {
+    "id": "cdb1d79a96945586",
+    "title": "Buy Tickets Randolph & his People",
+    "venue": "Arlington Cinema & Drafthouse",
+    "city": "Arlington",
+    "date": "2027-01-02",
+    "time": "8:00PM",
+    "price": 0,
+    "priceType": "fixed",
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://arlingtondrafthouse.com/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Arlington Cinema & Drafthouse",
+    "driveMin": 35
   },
   {
     "id": "449bb734b1284bd1",
@@ -841,6 +798,25 @@
     ]
   },
   {
+    "id": "7310116570d8be2b",
+    "title": "Foreign Language Film: “My Uncle”",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2027-01-07",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/foreign-language-film-my-uncle/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2027-01-07"
+  },
+  {
     "id": "eb3532f0fac4739d",
     "title": "McLean Project for the Arts to Host January 7 Artist Talk at MPA Berlage Arts & Education Center",
     "venue": "Fairfax-area venue",
@@ -924,6 +900,81 @@
     "sources": [
       "Arlington Cinema & Drafthouse"
     ]
+  },
+  {
+    "id": "da680eb8b8fc0ea1",
+    "title": "All fees included January 8-23 Purchase Tickets Fri 8 Singo Wine Bingo",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-08",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/events/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
+  },
+  {
+    "id": "e1642c4db7e63ac7",
+    "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-08",
+    "time": "8:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/events/list/?hide_subsequent_recurrences=1",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
+  },
+  {
+    "id": "1388a38b32363d4e",
+    "title": "Singo Wine Bingo - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-08",
+    "time": "7:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/event/singo-wine-bingo/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
+  },
+  {
+    "id": "310b7d18624a4eba",
+    "title": "Winchester Little Theatre: Eureka Day - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-08",
+    "time": "6:00 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Theatre",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/event/winchester-little-theatre-eureka-day/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
   },
   {
     "id": "1dd3e59af9beddda",
@@ -1663,6 +1714,24 @@
     ]
   },
   {
+    "id": "e22e042a6a08eb44",
+    "title": "Language Selection",
+    "venue": "Fairfax County parks",
+    "city": "Fairfax County",
+    "date": "2027-02-10",
+    "time": "1:00PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Park Event",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.fairfaxcounty.gov/events/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": true,
+    "source": "Fairfax County Park Authority",
+    "driveMin": 10
+  },
+  {
     "id": "194ecbd1b83d7d9f",
     "title": "Group Sales | Capital One Hall | Tysons, VA | Capital One Hall",
     "venue": "Capital One Hall",
@@ -1678,7 +1747,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Capital One Hall",
-    "driveMin": 25
+    "driveMin": 25,
+    "sources": [
+      "Capital One Hall"
+    ]
   },
   {
     "id": "26e89c1ecad916ae",
