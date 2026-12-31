@@ -132,27 +132,6 @@
     ]
   },
   {
-    "id": "e4d5d6d7bc52e3a3",
-    "title": "Bright Nights",
-    "venue": "NOVA Parks",
-    "city": "Northern Virginia",
-    "date": "2026-12-30",
-    "time": "8PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Park Event",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.novaparks.com/events/bright-nights",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": true,
-    "source": "NOVA Parks",
-    "driveMin": 35,
-    "sources": [
-      "NOVA Parks"
-    ]
-  },
-  {
     "id": "61ce65aeaa63e217",
     "title": "First Night Alexandria 2026",
     "venue": "Fairfax-area venue",
@@ -232,7 +211,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Arlington Cinema & Drafthouse",
-    "driveMin": 35
+    "driveMin": 35,
+    "sources": [
+      "Arlington Cinema & Drafthouse"
+    ]
   },
   {
     "id": "ee305e231371c369",
@@ -499,7 +481,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Arlington Cinema & Drafthouse",
-    "driveMin": 35
+    "driveMin": 35,
+    "sources": [
+      "Arlington Cinema & Drafthouse"
+    ]
   },
   {
     "id": "449bb734b1284bd1",
@@ -798,6 +783,79 @@
     ]
   },
   {
+    "id": "0626a1fb0de3f1a3",
+    "title": "EXHIBIT: Small Wonders",
+    "venue": "Franklin Park Arts Center",
+    "city": "Purcellville",
+    "date": "2027-01-06",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Arts & Market",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.franklinparkartscenter.org/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Franklin Park Arts Center",
+    "driveMin": 50
+  },
+  {
+    "id": "e9ca7cf71fc5a2f7",
+    "title": "Events for December 2026",
+    "venue": "Franklin Park Arts Center",
+    "city": "Purcellville",
+    "date": "2027-01-06",
+    "time": "9:00AM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.franklinparkartscenter.org/event/smallwonder/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Franklin Park Arts Center",
+    "driveMin": 50
+  },
+  {
+    "id": "b19c82df8dfb155f",
+    "title": "Whiskey Wednesday Guided Tasting with Dan at Vault & Cellar - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-06",
+    "time": "6:00 PM",
+    "price": 52.0,
+    "priceType": "fixed",
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/event/whiskey-wednesday-guided-tasting-with-dan-at-vault-cellar/2027-01-06/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
+  },
+  {
+    "id": "dbafb28ec59ef6b7",
+    "title": "Acting & Improv Class for grades 4-6",
+    "venue": "Fairfax-area venue",
+    "city": "Fairfax County",
+    "date": "2027-01-07",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Comedy",
+    "deal": false,
+    "verified": true,
+    "url": "https://artsfairfax.org/event/acting-improv-class-for-grades-4-6/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "ArtsFairfax",
+    "driveMin": 10,
+    "end": "2027-02-18"
+  },
+  {
     "id": "7310116570d8be2b",
     "title": "Foreign Language Film: “My Uncle”",
     "venue": "Fairfax-area venue",
@@ -814,7 +872,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2027-01-07"
+    "end": "2027-01-07",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "eb3532f0fac4739d",
@@ -917,7 +978,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "e1642c4db7e63ac7",
@@ -941,6 +1005,24 @@
     ]
   },
   {
+    "id": "b0e2c128f54a33c7",
+    "title": "Fri 8 Winchester Little Theatre: Eureka Day",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-08",
+    "time": "See official listing",
+    "price": null,
+    "priceType": null,
+    "cat": "Theatre",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/events/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75
+  },
+  {
     "id": "1388a38b32363d4e",
     "title": "Singo Wine Bingo - Winchester-Frederick County Convention & Visitors Bureau",
     "venue": "Winchester-area venue",
@@ -956,7 +1038,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "310b7d18624a4eba",
@@ -974,7 +1059,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "1dd3e59af9beddda",
@@ -1040,6 +1128,27 @@
     ]
   },
   {
+    "id": "3b2cbface3981faf",
+    "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
+    "venue": "Winchester-area venue",
+    "city": "Winchester",
+    "date": "2027-01-09",
+    "time": "8:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://visitwinchesterva.com/events/list/?hide_subsequent_recurrences=1",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Winchester-Frederick County CVB",
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
+  },
+  {
     "id": "2f7fbddb461448d9",
     "title": "Handley Library Behind-the-Scenes Tour - Winchester-Frederick County Convention & Visitors Bureau",
     "venue": "Winchester-area venue",
@@ -1055,7 +1164,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
+    "driveMin": 75,
+    "sources": [
+      "Winchester-Frederick County CVB"
+    ]
   },
   {
     "id": "a8c1abaed29368c8",
@@ -1541,7 +1653,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": true,
     "source": "Fairfax County Park Authority",
-    "driveMin": 10
+    "driveMin": 10,
+    "sources": [
+      "Fairfax County Park Authority"
+    ]
   },
   {
     "id": "793e93b03ba1834d",
