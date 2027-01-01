@@ -132,298 +132,6 @@
     ]
   },
   {
-    "id": "61ce65aeaa63e217",
-    "title": "First Night Alexandria 2026",
-    "venue": "Fairfax-area venue",
-    "city": "Fairfax County",
-    "date": "2026-12-31",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://artsfairfax.org/event/first-night-alexandria-2026/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "ArtsFairfax",
-    "driveMin": 10,
-    "end": "2026-12-31",
-    "sources": [
-      "ArtsFairfax"
-    ]
-  },
-  {
-    "id": "7cb9bd29ae5e22b3",
-    "title": "Events | The State Theatre",
-    "venue": "The State Theatre",
-    "city": "Falls Church",
-    "date": "2026-12-31",
-    "time": "9:30 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Theatre",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.thestatetheatre.com/events",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "The State Theatre",
-    "driveMin": 30,
-    "sources": [
-      "The State Theatre"
-    ]
-  },
-  {
-    "id": "c89e0ffb923dba61",
-    "title": "Camelot New Year’s Eve Performance — Workhouse Arts Center",
-    "venue": "Workhouse Arts Center",
-    "city": "Lorton",
-    "date": "2026-12-31",
-    "time": "8:00 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.workhousearts.org/calendar/camelot-f8sz8-9g2yg-wxjbt-jejj5-9p4pm-s2bfh-j9c3l-zlrds-p5tj6-66e59",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Workhouse Arts Center",
-    "driveMin": 35,
-    "sources": [
-      "Workhouse Arts Center"
-    ]
-  },
-  {
-    "id": "bf17ae7adb362102",
-    "title": "Home Calendar Map & Parking Menu FAQs View More NYE Comedy Show Produced by Benny Nwokeabia",
-    "venue": "Arlington Cinema & Drafthouse",
-    "city": "Arlington",
-    "date": "2026-12-31",
-    "time": "7:00PM",
-    "price": 0,
-    "priceType": "fixed",
-    "cat": "Comedy",
-    "deal": false,
-    "verified": true,
-    "url": "https://arlingtondrafthouse.com/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Arlington Cinema & Drafthouse",
-    "driveMin": 35,
-    "sources": [
-      "Arlington Cinema & Drafthouse"
-    ]
-  },
-  {
-    "id": "ee305e231371c369",
-    "title": "A Magical Night In Old Town New Year's Eve Celebration - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-12-31",
-    "time": "10:00 AM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/event/new-years-eve-celebration-glow-party-and-laser-light-show/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
-  },
-  {
-    "id": "3d18c9f0c0a7afea",
-    "title": "An Enchanted Night at Sweet Caroline's - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-12-31",
-    "time": "7:30 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/event/an-enchanted-night-at-sweet-carolines/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
-  },
-  {
-    "id": "0d03fd9f2eeecbc7",
-    "title": "Events Archive - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-12-31",
-    "time": "2PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/events/list/?hide_subsequent_recurrences=1",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
-  },
-  {
-    "id": "0ea10bf6f24b8afe",
-    "title": "Feast of the Seven Fishes at Bistro Sojo - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-12-31",
-    "time": "5:00 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/event/feast-of-the-seven-fishes-at-bistro-sojo/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75
-  },
-  {
-    "id": "1153b2ce2ca92f82",
-    "title": "George Washington Hotel New Year's Eve Concert - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-12-31",
-    "time": "8:30 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Music",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/event/george-washington-hotel-new-years-eve-concert/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
-  },
-  {
-    "id": "67e0954a7a2dbb6c",
-    "title": "Holiday Tours at Belle Grove Plantation - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-12-31",
-    "time": "6:00 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/event/holiday-tours-at-belle-grove-plantation/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
-  },
-  {
-    "id": "3a47d29048400e86",
-    "title": "New Years Eve with Violino Ristorante Italiano - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-12-31",
-    "time": "9:00 PM",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/event/new-years-eve-with-violino-ristorante-italiano/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
-  },
-  {
-    "id": "ef57e7e648632275",
-    "title": "North Loudoun Street, Winchester, VA, United States A Magical New Year’s Eve in Old Town",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-12-31",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/events/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
-  },
-  {
-    "id": "67903cbefb83114d",
-    "title": "Whiskey Wednesday Guided Tasting with Dan at Vault & Cellar - Winchester-Frederick County Convention & Visitors Bureau",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-12-31",
-    "time": "6:00 PM",
-    "price": 52.0,
-    "priceType": "fixed",
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/event/whiskey-wednesday-guided-tasting-with-dan-at-vault-cellar/2026-12-30/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
-  },
-  {
-    "id": "aeb70a3e9b7fed99",
-    "title": "evening. Head to the Old Courthouse lawn ... Read more Thu 31 An Enchanted Night at Sweet Caroline’s",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2026-12-31",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/events/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
-  },
-  {
     "id": "eff7b6e029e272ac",
     "title": "Language Selection",
     "venue": "Fairfax County parks",
@@ -464,6 +172,24 @@
     "sources": [
       "Winchester-Frederick County CVB"
     ]
+  },
+  {
+    "id": "b22e8a28e21a48c3",
+    "title": "Events | The State Theatre",
+    "venue": "The State Theatre",
+    "city": "Falls Church",
+    "date": "2027-01-02",
+    "time": "8:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Theatre",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.thestatetheatre.com/events",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The State Theatre",
+    "driveMin": 30
   },
   {
     "id": "cdb1d79a96945586",
@@ -853,7 +579,10 @@
     "park": false,
     "source": "ArtsFairfax",
     "driveMin": 10,
-    "end": "2027-02-18"
+    "end": "2027-02-18",
+    "sources": [
+      "ArtsFairfax"
+    ]
   },
   {
     "id": "7310116570d8be2b",
@@ -1594,6 +1323,24 @@
     "sources": [
       "The Birchmere"
     ]
+  },
+  {
+    "id": "d4546c79712e207b",
+    "title": "Events for January 2027",
+    "venue": "Franklin Park Arts Center",
+    "city": "Purcellville",
+    "date": "2027-01-20",
+    "time": "9:00AM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.franklinparkartscenter.org/event/small-wonders/",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "Franklin Park Arts Center",
+    "driveMin": 50
   },
   {
     "id": "3d8a37a49a11a6e2",
@@ -2436,6 +2183,24 @@
     ]
   },
   {
+    "id": "759594d21d044f2f",
+    "title": "Events for January 2027",
+    "venue": "The Birchmere",
+    "city": "Alexandria",
+    "date": "2027-04-06",
+    "time": "7:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.birchmere.com/events/month/?hide_subsequent_recurrences=1&shortcode=f0b1cb7d",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The Birchmere",
+    "driveMin": 40
+  },
+  {
     "id": "91894ae5fe627e54",
     "title": "Events for September 2026",
     "venue": "The Birchmere",
@@ -2622,8 +2387,8 @@
     ]
   },
   {
-    "id": "6e6e18fe7f373cd5",
-    "title": "Past Events from",
+    "id": "6d836f8215a7f445",
+    "title": "Past Events from 11/15/2026 - 12/31/2026",
     "venue": "The Birchmere",
     "city": "Alexandria",
     "date": "2027-04-06",
