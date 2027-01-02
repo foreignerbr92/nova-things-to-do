@@ -132,48 +132,6 @@
     ]
   },
   {
-    "id": "eff7b6e029e272ac",
-    "title": "Language Selection",
-    "venue": "Fairfax County parks",
-    "city": "Fairfax County",
-    "date": "2027-01-01",
-    "time": "10:00AM",
-    "price": null,
-    "priceType": null,
-    "cat": "Park Event",
-    "deal": false,
-    "verified": true,
-    "url": "https://www.fairfaxcounty.gov/events/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": true,
-    "source": "Fairfax County Park Authority",
-    "driveMin": 10,
-    "sources": [
-      "Fairfax County Park Authority"
-    ]
-  },
-  {
-    "id": "e988857082711924",
-    "title": "PM",
-    "venue": "Winchester-area venue",
-    "city": "Winchester",
-    "date": "2027-01-01",
-    "time": "See official listing",
-    "price": null,
-    "priceType": null,
-    "cat": "Experience",
-    "deal": false,
-    "verified": true,
-    "url": "https://visitwinchesterva.com/events/",
-    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
-    "park": false,
-    "source": "Winchester-Frederick County CVB",
-    "driveMin": 75,
-    "sources": [
-      "Winchester-Frederick County CVB"
-    ]
-  },
-  {
     "id": "b22e8a28e21a48c3",
     "title": "Events | The State Theatre",
     "venue": "The State Theatre",
@@ -189,7 +147,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "The State Theatre",
-    "driveMin": 30
+    "driveMin": 30,
+    "sources": [
+      "The State Theatre"
+    ]
   },
   {
     "id": "cdb1d79a96945586",
@@ -1340,7 +1301,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "Franklin Park Arts Center",
-    "driveMin": 50
+    "driveMin": 50,
+    "sources": [
+      "Franklin Park Arts Center"
+    ]
   },
   {
     "id": "3d8a37a49a11a6e2",
@@ -1425,6 +1389,27 @@
     "end": "2027-02-21",
     "sources": [
       "NextStop Theatre"
+    ]
+  },
+  {
+    "id": "99ad0bd8974ab5d9",
+    "title": "THE LEGWARMERS: THE ULTIMATE 80",
+    "venue": "The State Theatre",
+    "city": "Falls Church",
+    "date": "2027-01-30",
+    "time": "7:30PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.thestatetheatre.com/event-details/the-legwarmers-the-ultimate-80s-retro-dance-party",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The State Theatre",
+    "driveMin": 30,
+    "sources": [
+      "The State Theatre"
     ]
   },
   {
@@ -2099,6 +2084,24 @@
     ]
   },
   {
+    "id": "b735381f9abc81e2",
+    "title": "Events for 01/02/2027",
+    "venue": "The Birchmere",
+    "city": "Alexandria",
+    "date": "2027-04-06",
+    "time": "7:30 PM",
+    "price": null,
+    "priceType": null,
+    "cat": "Experience",
+    "deal": false,
+    "verified": true,
+    "url": "https://www.birchmere.com/events/today/?hide_subsequent_recurrences=1&shortcode=f0b1cb7d",
+    "note": "Automatically discovered from an official/public event listing; confirm details before going.",
+    "park": false,
+    "source": "The Birchmere",
+    "driveMin": 40
+  },
+  {
     "id": "2e8d7fd5c7c5202c",
     "title": "Events for 09/16/2026",
     "venue": "The Birchmere",
@@ -2198,7 +2201,10 @@
     "note": "Automatically discovered from an official/public event listing; confirm details before going.",
     "park": false,
     "source": "The Birchmere",
-    "driveMin": 40
+    "driveMin": 40,
+    "sources": [
+      "The Birchmere"
+    ]
   },
   {
     "id": "91894ae5fe627e54",
